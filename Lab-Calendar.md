@@ -1,1 +1,1 @@
-Lab calendar can be accessed here:
+Lab calendar can be accessed [HERE](https://calendar.google.com/calendar/embed?src=770mhk4kbm5hqboqfijimqcfl4%40group.calendar.google.com&ctz=America%2FNew_York)
