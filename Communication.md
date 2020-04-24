@@ -1,5 +1,5 @@
 Methods of communication include the following:
 
-Internal Lab Website
-
+Slack
+Google Calendar
 Github Lab Repository Issues
