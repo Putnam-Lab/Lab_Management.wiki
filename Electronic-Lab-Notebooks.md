@@ -37,6 +37,6 @@ Hannah Reich
 [Emma Strand](https://emmastrand.github.io/EmmaStrand_Notebook/)  
 [Sam Gurr](https://samgurr.github.io/SamJGurr_Lab_Notebook/)  
 [Dennis Conetta](https://dconetta.github.io/DAC_Putnam_Lab_Notebook/)  
-[Erin Chille](https://echille.github.io/E.-Chille-Open-Lab-Notebook/)
+[Erin Chille](https://echille.github.io/E.-Chille-Open-Lab-Notebook/)  
 Jill Ashey  
 Danielle Becker
