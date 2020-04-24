@@ -31,9 +31,12 @@ You write a markdown file in a text editor application. Here are some options:
 [Hollie Putnam](https://hputnam.github.io/Putnam_Lab_Notebook/)  
 [Maggie Schedl](https://meschedl.github.io/MESPutnam_Open_Lab_Notebook/)  
 [Tejashree Modak](https://tejashree1modak.github.io/TM_Putnam_Lab_Notebook/)  
-[Ariana Huffmyer](https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/)  
+[Ariana Huffmyer](https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/)
+Hannah Reich    
 [Kevin Wong](https://kevinhwong1.github.io/KevinHWong_Notebook/)  
 [Emma Strand](https://emmastrand.github.io/EmmaStrand_Notebook/)  
 [Sam Gurr](https://samgurr.github.io/SamJGurr_Lab_Notebook/)  
 [Dennis Conetta](https://dconetta.github.io/DAC_Putnam_Lab_Notebook/)  
 [Erin Chille](https://echille.github.io/E.-Chille-Open-Lab-Notebook/)
+Jill Ashey  
+Danielle Becker
