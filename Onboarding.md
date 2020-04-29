@@ -12,11 +12,12 @@ As a member of the lab you must also follow the [URI Student Code of Conduct](ht
 
 All Putnam Lab members are expected to keep an online laboratory notebook, see the [Electronic Lab Notebook wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) for all information. 
 
-### For Graduate Students
+### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Hollie and Maggie the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - You should fill out and go over a mentoring plan with Hollie, look to this [mentoring plan template](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Mentoring_PlanTemplate.md) for guidance
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
-   - [URI phD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
+   - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
+   - [URI master's degree requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/masters-degree-requirements/)
    - [URI graduate school manual](https://web.uri.edu/graduate-manual/)
    - [URI graduate school academic calendar](https://web.uri.edu/graduate-school/academics/academic-calendar/)
    - [Committee composition infographic](https://web.uri.edu/cels-gradprograms/files/URI-graduate-committee-composition-2016.pdf)
