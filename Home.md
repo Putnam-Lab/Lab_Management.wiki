@@ -8,4 +8,4 @@
 
 **The lab calendar can be accessed [here](https://calendar.google.com/calendar/embed?src=770mhk4kbm5hqboqfijimqcfl4%40group.calendar.google.com&ctz=America%2FNew_York)**
 
-**For resources on Bioinformatics use [this repository](https://github.com/Putnam-Lab/Bioinformatic_Resources)
+**For resources on Bioinformatics use [this repository](https://github.com/Putnam-Lab/Bioinformatic_Resources)**
