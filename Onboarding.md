@@ -12,6 +12,8 @@ As a member of the lab you must also follow the [URI Student Code of Conduct](ht
 
 All Putnam Lab members are expected to keep an online laboratory notebook, see the [Electronic Lab Notebook wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) for all information. 
 
+The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
+
 The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is the aquarium tank space for the synthetic coral project. Hollie's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. If you have any questions about the setup/layout of the lab please feel free to talk to Maggie (meschedl@uri.edu)
 ![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
 
@@ -22,10 +24,21 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
    - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
    - [URI master's degree requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/masters-degree-requirements/)
+   - [EMB specialization program details](https://web.uri.edu/cels-gradprograms/bes/emb/program-details/)
+   - [ALL GRADUATE SCHOOL FORMS](https://web.uri.edu/graduate-school/forms/)
    - [URI graduate school manual](https://web.uri.edu/graduate-manual/)
    - [URI graduate school academic calendar](https://web.uri.edu/graduate-school/academics/academic-calendar/)
    - [Committee composition infographic](https://web.uri.edu/cels-gradprograms/files/URI-graduate-committee-composition-2016.pdf)
-   - [Navigating the Grad Program powerpoint](https://web.uri.edu/cels-gradprograms/files/BES_2018_New.pdf)
+   - [Navigating the Grad Program powerpoint 2018](https://web.uri.edu/cels-gradprograms/files/BES_2018_New.pdf) and [Navigating the Grad Program powerpoint 2016](https://web.uri.edu/cels-gradprograms/files/NavigatingGradSchool_2016.pdf)
+
+**Some questions and answers from current grad students in Hollie's lab:**
+- About how to set up your committee: 
+   - "From my experience there was not a strict guideline for 'how to' set your committee. I did the following: (1) formal discussion with my PI to discuss committee members (2) arrive to a consensus with PI on committee members (3) assemble materials for an initial meeting (i.e. dissertation draft, powerpoint presentation) (4) reach out to ask the discussed faculty to join your committee (5)  Once they agree, follow-up to schedule a formal meeting with whole committee to present dissertation direction."
+   - "In addition to Hollie, you need one INSIDE (the same department as Hollie, i.e. Biology) and one OUTSIDE (a different department as Hollie, e.g. FAVS, CMB, NRS, etc) committee member. This forms your CORE committee. You should email perspective committee members that align with your research/professional goals to set up a meeting. Once you have decided, initiate the grad form 'Establishment of a Doctoral Committee.' "
+- About the Qualifying Exam:
+   - "You only need to complete a qualifying exam if you do not have a master's degree. This exam can be any format that the major professor decides on. Some examples of qualifying exams are: a presentation of your dissertation proposal, a review paper/manuscript, or a proposal that could be submitted for funding. Once you have confirmed the format, schedule a time and room with your committee members. This exam has to be a minimum of 2 hours. If you passed, Hollie has to initiate the grad form "Results of Qualifying Examination". I find it helpful to fill out the student information, save or screenshot the form, and send it to Hollie to help her initiate the form." 
+- About the Comprehensive Exam: 
+   - "About 2 months prior to your expected comprehensive exam date, meet with your committee members to discuss their written comprehensive exam format and study materials. Each professor can have different formats (open/closed book) with different time limits. You will need an additional outside committee member to serve as your chair. They will not give you a written examination, however they will ask you questions based on your dissertation proposal during your oral examination. Once dates and exam styles are confirmed, fill out the "Request to schedule Written and Oral Comprehensive Exam" form. Do this at least 2 weeks before the exam. Once the written examinations are done, have Hollie initiate the "Results of Written Comprehensive Exam" form. If you passed, proceed to the oral part of the exam ~2 weeks after. Once the oral examinations are done, the graduate school will send out the "Results of Oral comprehensive exam" form. This form is not on the grad form/transform platform."
 
 ### For Post-Doctoral Researchers
 - All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Hollie and Maggie the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
