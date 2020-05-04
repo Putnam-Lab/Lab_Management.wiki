@@ -1,8 +1,8 @@
 ### URI travel information links: 
-- [getting started](https://web.uri.edu/controller/travel/getting-started/) 
-- [booking travel](https://web.uri.edu/controller/travel/book/) 
-- [during travel](https://web.uri.edu/controller/travel/while-youre-away/) 
-- [travel return](https://web.uri.edu/controller/travel/returning/)
+- [Getting started](https://web.uri.edu/controller/travel/getting-started/) 
+- [Booking travel](https://web.uri.edu/controller/travel/book/) 
+- [During travel](https://web.uri.edu/controller/travel/while-youre-away/) 
+- [Travel return](https://web.uri.edu/controller/travel/returning/)
 
 ### Before Travel
 
