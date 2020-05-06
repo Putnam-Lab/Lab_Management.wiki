@@ -25,11 +25,18 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
    - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
    - [URI master's degree requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/masters-degree-requirements/)
    - [EMB specialization program details](https://web.uri.edu/cels-gradprograms/bes/emb/program-details/)
+   - [EMB curriculum](https://web.uri.edu/cels-gradprograms/files/IEB-Grad-Program-042914-FINAL.pdf) (yes the name is wrong but the information is correct) 
    - [ALL GRADUATE SCHOOL FORMS](https://web.uri.edu/graduate-school/forms/)
+   - [General program timeline](https://web.uri.edu/cels-gradprograms/files/Timeline-for-MSc-and-PhD-BES-students-April-2014-FINAL.pdf)
    - [URI graduate school manual](https://web.uri.edu/graduate-manual/)
    - [URI graduate school academic calendar](https://web.uri.edu/graduate-school/academics/academic-calendar/)
    - [Committee composition infographic](https://web.uri.edu/cels-gradprograms/files/URI-graduate-committee-composition-2016.pdf)
    - [Navigating the Grad Program powerpoint 2018](https://web.uri.edu/cels-gradprograms/files/BES_2018_New.pdf) and [Navigating the Grad Program powerpoint 2016](https://web.uri.edu/cels-gradprograms/files/NavigatingGradSchool_2016.pdf)
+   - If you are enrolling as an in-state student, use [this link](https://web.uri.edu/graduate-school/admission/residency-guidelines/) to prove you live in Rhode Island
+   - [URI Grad Student Union](https://www.urigau.org/)
+   - [Graduate student fee payment plan](https://www.urigau.org/student-fee-payment-plan-1) and [here](https://static1.squarespace.com/static/58ee69d2197aea0b0daa9d88/t/59a6e883d2b857a0be0c7779/1504110723506/Grad-Assistant-Fee-Deferment+2017.pdf)
+   - [Housing listings](https://web.uri.edu/gsa/ad_listing/)
+
 
 **Some questions and answers from current grad students in Hollie's lab:**
 - About how to set up your committee: 
@@ -46,4 +53,10 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### For Undergraduate Researchers
 - All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Hollie and Maggie the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- Create a mentoring plan with the graduate student(s) you will be most closely working with (?)   
+- Create a mentoring plan with Hollie and have a conversation about if you should have a mentoring plan with the graduate student you are most closely working with. 
+
+### Miscellanious
+
+Getting connected to the URI WiFi can be a process. You want to be connected to the URI Secure network. Look [here](https://security.uri.edu/safeconnect/) for details. Additionally you can go to the IT office in the library LL19, which is on the bottom floor. They can connect your phone and your computer. 
+
+Signing up for listservs. Use [this link](https://listserv.uri.edu/scripts/wa-URIEDU.exe?INDEX&INDEX). Using your URI email address, register a password. Navigate to “LISTSERV Archives” on the left menu. Search by list name or title. If you are a grad student you should sign up for CELSBES and GRADSCHL. Click on the title of the list you would like to subscribe to. Click on the box on the top left with the three lines running through the center. Click “Subscribe or Unsubscribe”. Enter your name and hit subscribe. You will be sent a confirmation email. Click the link in the email to confirm your subscription.
