@@ -53,6 +53,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### For Undergraduate Researchers
 - All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam and Maggie the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- Talk with Maggie about the safety trainings you had to do for lab classes at URI, you may not need to repeat some for work in the research lab.
 - If you desire to have a mentoring plan, talk to Dr. Putnam about creating one that pertains to your role in the lab. Look at the [graduate student template](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Mentoring_PlanTemplate.md) for ideas, however it does not need to be that detailed. 
 
 ### Miscellaneous
