@@ -10,10 +10,10 @@ Credit: This notebook is built with Jekyll Now forked from Barry Clark https://g
 
 **How to set up your online lab notebook**
 
-- [Forking and customizing notebook repository instructions from Maggie Schedl](https://github.com/Putnam-Lab/Lab_Management/blob/master/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
-- [Making online notebook protocol from Kevin Wong](https://github.com/Putnam-Lab/Lab_Management/blob/master/Laboratory_Notebooks/Github-Notebook-Protocol.md)
-- [Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Laboratory_Notebooks/Protocol-Post-Template.md)
-- [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Laboratory_Notebooks/Sample-Processing.md)
+- [Forking and customizing notebook repository instructions from Maggie Schedl](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
+- [Making online notebook protocol from Kevin Wong](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Github-Notebook-Protocol.md)
+- [Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Protocol-Post-Template.md)
+- [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Sample-Processing.md)
 
 Our notebooks are written in markdown format. Here are some resources on how to write with markdown syntax:
 - [Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet/)
