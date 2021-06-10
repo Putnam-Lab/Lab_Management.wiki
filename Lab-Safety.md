@@ -2,6 +2,10 @@ Your safety in our lab is our top priority, and you have the right to know the c
 
 **Before anyone begins labwork in the wet lab, it is _manditory_ that they through the lab safety orientation checklist with the Lab Manager Maggie Schedl, talk to her in person or email (meschedl@uri.edu) to set up a time.**
 
+**Safety Trainings Required for Working in the Putnam Lab**
+- PPP Lab Chemical and Waste Training [here](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/Chemical-and-Waste-Lab-Training-Info.md)
+- If working with Liquid Nitrogen, you must first complete [this training](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md)
+
 **Safety Trainings Required at URI**
 - Initial Lab Safety and Hazardous Waste Management   
       - Use [URI Training Schedules Website](https://web.uri.edu/ehs/training_schedule/) to view all trainings  
