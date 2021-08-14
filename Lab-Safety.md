@@ -14,7 +14,7 @@ Your safety in our lab is our top priority, and you have the right to know the c
 - [PDF of initial hazardous waste safety course](https://web.uri.edu/ehs/files/InitialSlides.pdf)
 - [CITI Responsible Conduct of Research training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/)
 
-**Safety Trainings Reporting Required **
+**Safety Trainings Reporting Required **  
 [Report Here](https://docs.google.com/forms/d/e/1FAIpQLSfqb7t7f4DylIXU1MN7aMe-l6IVSdW1Jcu8OV98iS9ONWXm6g/viewform?usp=sf_link)
 
 ### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
