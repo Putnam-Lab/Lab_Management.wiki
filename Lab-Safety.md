@@ -5,17 +5,16 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 
 ## These MUST be Completed Before Starting Work in the Lab
 - [**URI Initial Lab Safety**](#URI_Initial_Lab_Safety)
-- ##[**CITI Trainings**](#CITI_Trainings)
+- [**CITI Trainings**](#CITI_Trainings)
    - [**CITI Responsible Conduct of Research**](#CITI_RCR)
    - [**CITI Lab Chemical Safety Training**](#CITI_Lab_Chemical_Safety)
    - [**CITI Compressed Gas Safety**](#CITI_Compressed_Gas_Safety)
-
 - [**PPP_Chemical_and_Waste_Training**](#PPP_Chemical_and_Waste_Training)
 - [**PPP_Lab_Safety_Walkthrough_and_Checklist**](#PPP_Lab_Safety_Walkthrough_and_Checklist)
 
 ## These MUST be done if you work with specific equipment
-- [Liquid Nitrogen Training](#Liquid Nitrogen Training)
-- [Nanomaterials Safety](#Nanomaterials Safety)
+- [**Liquid Nitrogen Training**](#Liquid_Nitrogen_Training)
+- [**Nanomaterials Safety**](#Nanomaterials_Safety)
 
 
 ## Online Training Registration Site
@@ -69,7 +68,7 @@ When you are done with a training, Click **access your completion records**. The
 - The student mentoring you/PI, or senior lab member will do this with you on your first day coming into the lab
 - [Checklist](https://docs.google.com/document/d/1plkGz0kn3ubKjOiaz8o5tnb-2ApSUXL9/edit#heading=h.gjdgxs)
 
-## Liquid Nitrogen Training
+<a name="Liquid_Nitrogen_Training"></a> **Liquid_Nitrogen_Training** 
 #### If you are going to use our LN2 tanks, you MUST go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
 
 **Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc-GkvKIAPjyHMYcQwfDuoZZfON_4pJW19Htjad9_6jw3S_nw/viewform?usp=sf_link)**
@@ -78,7 +77,7 @@ This has information about how we use liquid nitrogen in our lab, what materials
 
 #### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
-## Nanomaterials Safety 
+<a name="Nanomaterials_Safety"></a> **Nanomaterials_Safety** 
 #### If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you MUST go through Working Safely with Nanomaterials Training [Register Here](https://web.uri.edu/ehs/training_registration_form/)
 [CNT Safety Guidelines](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
 
