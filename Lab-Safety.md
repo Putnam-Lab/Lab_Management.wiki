@@ -70,7 +70,7 @@ When you are done with a training, Click **access your completion records**. The
 - Upload the completed checklist to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
 <a name="Liquid_Nitrogen_Training"></a> **Liquid Nitrogen Training** 
-#### If you are going to use our LN2 tanks, you MUST go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
+If you are going to use our LN2 tanks, you **MUST** go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
 
 Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://forms.gle/sjj3JhxG5yAusymr8)
 
