@@ -89,14 +89,6 @@ If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you M
 <a name="Safety_Trainings_Reporting"></a> **Safety Trainings Reporting** 
 [Upload all completed trainings here](https://forms.gle/sjj3JhxG5yAusymr8)
 
-
-### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
-If you fill your hazardous waste container, please request the pickup yourself or work with the Lab Captains. Pick ups are only once every two weeks on Thursdays. 
-
-If you have questions about if your protocol/procedure generates a hazardous waste first look at the documents that are available with the components. All kits have an SDS (safety data sheet) even if there isn't anything hazardous in them, these should be available on the website where they are from. Additionally, you could just google components to look for SDSs. You should also talk to Dr. Putnam about generating hazardous wastes. You also need to pay attention to the container you put the waste in, some chemicals cannot be stored plastic containers.   
-The URI Environmental Health and Safety staff are also very responsive over email : Nancy Paterson (nancy_paterson@uri.edu), Connie Heird (cheird@uri.edu), Abigail Bernier (akbernier@uri.edu).
-
-
 **Other Lab Safety Resources from URI**  
 - [Lab safety overview video](https://www.youtube.com/watch?v=QgKEHqBgBsg)
 - [CBLS lab safety Video](https://www.youtube.com/watch?v=J-Z956tvm8g)
@@ -125,3 +117,8 @@ The URI Environmental Health and Safety staff are also very responsive over emai
 [Flammable Cabinet](https://docs.google.com/spreadsheets/d/1zK0xu15-GbZZHbMn1c6KBIiyrqHP2JBaZk9D6JZS9m4/edit?usp=sharing)  
 [Acid Cabinet](https://docs.google.com/spreadsheets/d/1dwlUYW4-N5DY5oxGRozCAJFwtQqWlj5EFX-ifgvy3RY/edit?usp=sharing)  
 
+### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
+If you fill your hazardous waste container, please request the pickup yourself or work with the Lab Captains. Pick ups are only once every two weeks on Thursdays. 
+
+If you have questions about if your protocol/procedure generates a hazardous waste first look at the documents that are available with the components. All kits have an SDS (safety data sheet) even if there isn't anything hazardous in them, these should be available on the website where they are from. Additionally, you could just google components to look for SDSs. You should also talk to Dr. Putnam about generating hazardous wastes. You also need to pay attention to the container you put the waste in, some chemicals cannot be stored plastic containers.   
+The URI Environmental Health and Safety staff are also very responsive over email : Nancy Paterson (nancy_paterson@uri.edu), Connie Heird (cheird@uri.edu), Abigail Bernier (akbernier@uri.edu).
