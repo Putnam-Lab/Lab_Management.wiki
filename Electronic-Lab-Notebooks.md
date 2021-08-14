@@ -10,8 +10,8 @@ Credit: This notebook is built with Jekyll Now forked from Barry Clark https://g
 
 **How to set up your online lab notebook**
 
-- [Forking and customizing notebook repository instructions from Maggie Schedl](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
-- [Making online notebook protocol from Kevin Wong](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Github-Notebook-Protocol.md)
+- [Forking and customizing notebook repository instructions](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
+- [Making online notebook protocol](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Github-Notebook-Protocol.md)
 - [Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Protocol-Post-Template.md)
 - [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Sample-Processing.md)
 
@@ -32,7 +32,7 @@ You write a markdown file in a text editor application. Here are some options:
 [Maggie Schedl](https://meschedl.github.io/MESPutnam_Open_Lab_Notebook/)  
 [Tejashree Modak](https://tejashree1modak.github.io/TM_Putnam_Lab_Notebook/)  
 [Ariana Huffmyer](https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/)  
-Hannah Reich    
+[Hannah Reich](https://hgreich.github.io/HGRlabnotebook/)    
 [Kevin Wong](https://kevinhwong1.github.io/KevinHWong_Notebook/)  
 [Emma Strand](https://emmastrand.github.io/EmmaStrand_Notebook/)  
 [Sam Gurr](https://samgurr.github.io/SamJGurr_Lab_Notebook/)  
@@ -40,3 +40,4 @@ Hannah Reich
 [Erin Chille](https://echille.github.io/E.-Chille-Open-Lab-Notebook/)  
 [Jill Ashey](https://jillashey.github.io/JillAshey_Putnam_Lab_Notebook/)  
 [Danielle Becker](https://daniellembecker.github.io/DanielleBecker_Lab_Notebook/)
+[Lauren Zane]()
