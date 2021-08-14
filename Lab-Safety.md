@@ -1,6 +1,4 @@
-Your safety in our lab is our top priority, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
-
-**Before anyone begins labwork in the wet lab, it is _manditory_ that they through the lab safety orientation checklist with the Lab Captain**
+Your **safety in our lab is our top priority**, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
 
 # Safety Trainings Required in the PPP Labs
 
