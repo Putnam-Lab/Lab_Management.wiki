@@ -42,14 +42,12 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - Understanding how to conduct research responsibly will make you and the lab members around you better scientists and colleagues
 
 <a name="CITI_Lab_Chemical_Safety"></a> **CITI Lab Chemical Safety**  
-**Laboratory Chemical Safety**
 - This will take **2 hours to complete, at least**, please give yourself adequate time/go back to modules you haven't completed
 - I would suggest selecting to take **Classic** mode, where everything is text for you to read. Audio/visual mode is entirely videos, which may take you longer
 - The modules on "Transporting Hazardous Chemicals" and "Chemical Security" are **not** required. We do not ship hazardous chemicals, and we do not have concerns about security in our lab. You still have to take them to complete the certification, but if you get 0/0 on the quiz that's no big deal
 - **The most important thing is that you read/listen to the training and understand the information.** Some of the quiz questions are very specific on legal things or government departments. Those are not as important as understanding lab, chemical, and waste safety. Getting 100% on each quiz is not required, but please **take the time to read through this fully, it will make you a better scientist**
 
 <a name="CITI_Compressed_Gas_Safety"></a> **CITI Compressed Gas Safety**  
-**Compressed Gases Safety**
 - This can be done separately if you would like, or it is included in the Lab Chemical Safety as the final module
 - If you have done the Lab Chemical Safety, and you have also signed up for this, it will show as "completed already" when you try to go to it through the portal
 - If you do it before you do the Lab Chemical Safety, then it will be one less module to do in that one
