@@ -1,10 +1,10 @@
 ## Welcome to the Putnam Lab Management Wiki Set. Each page contains helpful information and links about important topics in our lab. Navigation is the panel on the right. 
 
-For information on how to set up and use an Online Lab Notebook use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks)
+For information about onboarding into our lab use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Onboarding)
 
 For information on lab safety use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 
-For information about onboarding into our lab use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Onboarding)
+For information on how to set up and use an Online Lab Notebook use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks)
 
 For information on traveling with URI use [this page](https://github.com/Putnam-Lab/Lab_Management/wiki/Travel-Information)
 
