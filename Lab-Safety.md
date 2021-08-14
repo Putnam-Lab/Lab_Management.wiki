@@ -1,7 +1,7 @@
 Your **safety in our lab is our top priority**, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
 
 # Safety Trainings Required in the Putnam Lab
-[Safety Trainings Reporting](## Safety Trainings Reporting)
+[Safety Trainings Reporting](#Safety_Trainings_Reporting)
 
 ## These MUST be Completed Before Starting Work in the Lab
 - [**URI Initial Lab Safety**](#URI_Initial_Lab_Safety)
@@ -81,6 +81,7 @@ This has information about how we use liquid nitrogen in our lab, what materials
 [CNT Safety Guidelines](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
 
 # Safety Trainings Reporting Required  
+<a name="Safety_Trainings_Reporting"></a> **Safety Trainings Reporting** 
 [Report Here](https://docs.google.com/forms/d/e/1FAIpQLSfqb7t7f4DylIXU1MN7aMe-l6IVSdW1Jcu8OV98iS9ONWXm6g/viewform?usp=sf_link)
 
 
