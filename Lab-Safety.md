@@ -16,6 +16,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - [**Liquid Nitrogen Training**](#Liquid_Nitrogen_Training)
 - [**Nanomaterials Safety**](#Nanomaterials_Safety)
 
+# Training Details
 
 #### Online Training Registration Site
 - [URI Online Safety Training Registration](https://web.uri.edu/ehs/training_registration_form/) 
