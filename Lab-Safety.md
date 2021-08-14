@@ -4,17 +4,17 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 [Safety Trainings Reporting](## Safety Trainings Reporting)
 
 ## These MUST be Completed Before Starting Work in the Lab
-- [**URI Initial Lab Safety**](#URI Initial Lab Safety)
-- [**CITI Trainings**](#CITI Trainings)
-   - [**CITI Responsible Conduct of Research**](#CITI RCR)
-   - [**CITI Lab Chemical Safety Training**](#CITI Lab Chemical Safety)
-   - [**CITI Compressed Gas Safety**](#CITI Compressed Gas Safety)
-- [**PPP_Chemical_and_Waste_Training**](#PPP Chemical and Waste Training)
-- [**PPP_Lab_Safety_Walkthrough_and_Checklist**](#PPP Lab Safety Walkthrough and Checklist)
+- [**URI Initial Lab Safety**](#URI_Initial_Lab_Safety)
+- [**CITI Trainings**](#CITI_Trainings)
+   - [**CITI Responsible Conduct of Research**](#CITI_RCR)
+   - [**CITI Lab Chemical Safety Training**](#CITI_Lab_Chemical_Safety)
+   - [**CITI Compressed Gas Safety**](#CITI_Compressed_Gas_Safety)
+- [**PPP Chemical and Waste Training**](#PPP_Chemical_and_Waste_Training)
+- [**PPP Lab Safety Walkthrough and Checklist**](#PPP_Lab_Safety_Walkthrough_and_Checklist)
 
 ## These MUST be done if you work with specific equipment
-- [**Liquid Nitrogen Training**](#Liquid Nitrogen Training)
-- [**Nanomaterials Safety**](#Nanomaterials Safety)
+- [**Liquid Nitrogen Training**](#Liquid_Nitrogen_Training)
+- [**Nanomaterials Safety**](#Nanomaterials_Safety)
 
 
 ## Online Training Registration Site
