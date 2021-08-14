@@ -40,12 +40,12 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
    - Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 
 ### For Post-Doctoral Researchers
-- All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) upload completion certificate [here](https://forms.gle/sjj3JhxG5yAusymr8). For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Postdoc_Individual_Development_Plan_IDP.docx)
 - Complete required [Lab Safety Trainings](https://github.com/meschedl/PPP-Lab-Resources/tree/master/Lab_Safety_and_Training)
 
 ### For Undergraduate Researchers
-- All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) [here](https://forms.gle/sjj3JhxG5yAusymr8). For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - Dr. Putnam will work with you on a mentoring plan.
 
