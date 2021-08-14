@@ -1,6 +1,6 @@
 Your safety in our lab is our top priority, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
 
-**Before anyone begins labwork in the wet lab, it is _manditory_ that they through the lab safety orientation checklist with the Lab Manager Maggie Schedl, talk to her in person or email (meschedl@uri.edu) to set up a time.**
+**Before anyone begins labwork in the wet lab, it is _manditory_ that they through the lab safety orientation checklist with the Lab Captain**
 
 **Safety Trainings Required for Working in the Putnam Lab**
 - PPP Lab Chemical and Waste Training [here](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/Chemical-and-Waste-Lab-Training-Info.md)
@@ -14,10 +14,13 @@ Your safety in our lab is our top priority, and you have the right to know the c
 - [PDF of initial hazardous waste safety course](https://web.uri.edu/ehs/files/InitialSlides.pdf)
 - [CITI Responsible Conduct of Research training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/)
 
-### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
-If you fill your hazardous waste container, please either request the pickup yourself or tell Maggie as soon as you realize. Pick ups are only once every two weeks on Thursdays. 
+**Safety Trainings Reporting Required **
+[Report Here](https://docs.google.com/forms/d/e/1FAIpQLSfqb7t7f4DylIXU1MN7aMe-l6IVSdW1Jcu8OV98iS9ONWXm6g/viewform?usp=sf_link)
 
-If you have questions about if your protocol/procedure generates a hazardous waste first look at the documents that are available with the components. All kits have an SDS (safety data sheet) even if there isn't anything hazardous in them, these should be available on the website where they are from. Additionally, you could just google components to look for SDSs. You should also talk to Maggie about generating hazardous wastes. You also need to pay attention to the container you put the waste in, some chemicals cannot be stored plastic containers.   
+### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
+If you fill your hazardous waste container, please request the pickup yourself or work with the Lab Captains. Pick ups are only once every two weeks on Thursdays. 
+
+If you have questions about if your protocol/procedure generates a hazardous waste first look at the documents that are available with the components. All kits have an SDS (safety data sheet) even if there isn't anything hazardous in them, these should be available on the website where they are from. Additionally, you could just google components to look for SDSs. You should also talk to Dr. Putnam about generating hazardous wastes. You also need to pay attention to the container you put the waste in, some chemicals cannot be stored plastic containers.   
 The URI Environmental Health and Safety staff are also very responsive over email : Nancy Paterson (nancy_paterson@uri.edu), Connie Heird (cheird@uri.edu), Abigail Bernier (akbernier@uri.edu).
 
 
