@@ -20,7 +20,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- You should fill out and go over a mentoring plan with Dr. Putnam, look to this [mentoring plan template](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Mentoring_PlanTemplate.md) for guidance
+- - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/raw/master/Onboarding/Graduate_Individual_Development_Plan_IDP.docx)
 - Graduate student offices are either on the first floor in room 167 or on the fourth floor (452)
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
    - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
@@ -41,7 +41,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### For Post-Doctoral Researchers
 - All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Postdoc_Individual_Development_Plan_IDP.docx) which is a more self-directed outline of where your role in the lab will be and skills to gain. 
+- You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Postdoc_Individual_Development_Plan_IDP.docx)
 - Complete required [Lab Safety Trainings](https://github.com/meschedl/PPP-Lab-Resources/tree/master/Lab_Safety_and_Training)
 
 ### For Undergraduate Researchers
