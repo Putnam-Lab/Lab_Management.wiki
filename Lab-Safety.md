@@ -18,7 +18,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 ## Online Training Registration Site
 - [URI Online Safety Training Registration](https://web.uri.edu/ehs/training_registration_form/) 
 
-### URI Lab Safety Online training
+#URI Lab Safety Online training
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select "Initial: Lab Safety and Hazardous Waste Management" from the dropdown.
 - Every 12 months you need to complete "Refresher: Prudent Practices in Lab and Hazardous Waste Management" and can register on the same site.
 
