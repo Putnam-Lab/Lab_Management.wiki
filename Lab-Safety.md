@@ -25,7 +25,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select "Initial: Lab Safety and Hazardous Waste Management" from the dropdown.
 - Every 12 months you need to complete "Refresher: Prudent Practices in Lab and Hazardous Waste Management" and can register on the same site.
 
-<a name="CITI_Trainings"></a> **CITI Trainings**    
+<a name="CITI_Trainings"></a> # CITI Trainings    
 
 #### How to sign up for CITI trainings  
 - Follow [these guidelines](https://web.uri.edu/research-admin/office-of-research-integrity/ori-training/citi-program/) for registering/getting a login. Note that it's University of Rhode Island you type in, without the 'The'.
