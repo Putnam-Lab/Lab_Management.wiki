@@ -35,8 +35,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - You can also select **Compressed Gases Safety** to do separately from the Lab Chemical Safety, if you don't do it separately, they will include it in the general training
 - Scroll to the bottom and select submit
 
-<a name="CITI_RCR"></a> **CITI_RCR**  
-**RCR, Responsible Conduct of Research**
+<a name="CITI_RCR"></a> **CITI RCR, Responsible Conduct of Research**  
 - This will also take you some time to complete so give yourself a good amount of time for it
 - Not all of the content is completely relevant to our labs, but the concepts of conducting responsible research are **crucial**
 - Understanding how to conduct research responsibly will make you and the lab members around you better scientists and colleagues
