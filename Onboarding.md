@@ -61,6 +61,6 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### Miscellaneous
 
-Getting connected to the URI WiFi can be a process. You want to be connected to the URI Secure network. Look [here](https://security.uri.edu/safeconnect/) for details. Additionally you can go to the IT office in the library LL19, which is on the bottom floor. They can connect your phone and your computer. 
+Getting connected to the [URI WiFi](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/) can be a process. You want to be connected to the URI Secure network [see here](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/). Additionally you can go to the IT office in the library LL19, which is on the bottom floor. They can connect your phone and your computer. 
 
 Signing up for listservs. Use [this link](https://listserv.uri.edu/scripts/wa-URIEDU.exe?INDEX&INDEX). Using your URI email address, register a password. Navigate to “LISTSERV Archives” on the left menu. Search by list name or title. If you are a grad student you should sign up for CELSBES and GRADSCHL. Click on the title of the list you would like to subscribe to. Click on the box on the top left with the three lines running through the center. Click “Subscribe or Unsubscribe”. Enter your name and hit subscribe. You will be sent a confirmation email. Click the link in the email to confirm your subscription.
