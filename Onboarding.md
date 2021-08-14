@@ -19,7 +19,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 ![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
 
 ### For Graduate Students (Master's and PhD students)
-- All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) upload pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/raw/master/Onboarding/Graduate_Individual_Development_Plan_IDP.docx)
 - Graduate student offices are either on the first floor in room 167 or on the fourth floor (452)
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
