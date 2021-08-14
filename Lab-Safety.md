@@ -24,7 +24,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select "Initial: Lab Safety and Hazardous Waste Management" from the dropdown.
 - Every 12 months you need to complete "Refresher: Prudent Practices in Lab and Hazardous Waste Management" and can register on the same site.
 
-<a name="CITI_Trainings"></a> **CITI_Trainings**  
+<a name="CITI_Trainings"></a> **CITI Trainings**  
 **How to sign up for CITI trainings**  
 - Follow [these guidelines](https://web.uri.edu/research-admin/office-of-research-integrity/ori-training/citi-program/) for registering/getting a login. Note that it's University of Rhode Island you type in, without the 'The'.
 - Go to **My Courses** by clicking on the top bar
@@ -40,14 +40,14 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - Not all of the content is completely relevant to our labs, but the concepts of conducting responsible research are **crucial**
 - Understanding how to conduct research responsibly will make you and the lab members around you better scientists and colleagues
 
-<a name="CITI_Lab_Chemical_Safety"></a> **CITI_Lab_Chemical_Safety**  
+<a name="CITI_Lab_Chemical_Safety"></a> **CITI Lab Chemical Safety**  
 **Laboratory Chemical Safety**
 - This will take **2 hours to complete, at least**, please give yourself adequate time/go back to modules you haven't completed
 - I would suggest selecting to take **Classic** mode, where everything is text for you to read. Audio/visual mode is entirely videos, which may take you longer
 - The modules on "Transporting Hazardous Chemicals" and "Chemical Security" are **not** required. We do not ship hazardous chemicals, and we do not have concerns about security in our lab. You still have to take them to complete the certification, but if you get 0/0 on the quiz that's no big deal
 - **The most important thing is that you read/listen to the training and understand the information.** Some of the quiz questions are very specific on legal things or government departments. Those are not as important as understanding lab, chemical, and waste safety. Getting 100% on each quiz is not required, but please **take the time to read through this fully, it will make you a better scientist**
 
-<a name="CITI_Compressed_Gas_Safety"></a> **CITI_Compressed_Gas_Safety**  
+<a name="CITI_Compressed_Gas_Safety"></a> **CITI Compressed Gas Safety**  
 **Compressed Gases Safety**
 - This can be done separately if you would like, or it is included in the Lab Chemical Safety as the final module
 - If you have done the Lab Chemical Safety, and you have also signed up for this, it will show as "completed already" when you try to go to it through the portal
@@ -55,19 +55,19 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 
 When you are done with a training, Click **access your completion records**. Then select **view/print completion report**. Make sure you select the **report** option so scores are reported. Save this report and use it to upload to the [PPP Training google form](https://forms.gle/sjj3JhxG5yAusymr8).
 
-<a name="PPP_Chemical_and_Waste_Training"></a> **PPP_Chemical_and_Waste_Training**  
+<a name="PPP_Chemical_and_Waste_Training"></a> **PPP Chemical and Waste Training**  
 ### [PPP Chemical and Waste Training](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/Chemical-and-Waste-Lab-Training-Info.md)
 - This is specifics on chemicals in our lab, where they are, and how to dispose of things, and what to do in emergencies
 - **Please go back to this document!!!** It has the links to all the chemicals in the lab, links to necessary EHS info, pictograms, forms to fill out if there is a chemical exposure, etc
 - **This is where a list of all very dangerous chemicals in our lab is. It is your right as an employee to know what hazardous chemicals are in your workplace**
 - Respond to the questions at the end of the document and record them as a doc or a PDF. Upload that to the [PPP Lab Training Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc-GkvKIAPjyHMYcQwfDuoZZfON_4pJW19Htjad9_6jw3S_nw/viewform?usp=sf_link)
 
-<a name="PPP_Lab_Safety_Walkthrough_and_Checklist"></a> **PPP_Lab_Safety_Walkthrough_and_Checklist**  
+<a name="PPP_Lab_Safety_Walkthrough_and_Checklist"></a> **PPP Lab Safety Walkthrough and Checklist**  
 - This walks you through where all the PPE, safety showers, first aid, SDS, chemicals, SSAs, etc. are in the lab
 - The student mentoring you/PI, or senior lab member will do this with you on your first day coming into the lab
 - [Checklist](https://docs.google.com/document/d/1plkGz0kn3ubKjOiaz8o5tnb-2ApSUXL9/edit#heading=h.gjdgxs)
 
-<a name="Liquid_Nitrogen_Training"></a> **Liquid_Nitrogen_Training** 
+<a name="Liquid_Nitrogen_Training"></a> **Liquid Nitrogen Training** 
 #### If you are going to use our LN2 tanks, you MUST go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
 
 **Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc-GkvKIAPjyHMYcQwfDuoZZfON_4pJW19Htjad9_6jw3S_nw/viewform?usp=sf_link)**
@@ -76,7 +76,7 @@ This has information about how we use liquid nitrogen in our lab, what materials
 
 #### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
-<a name="Nanomaterials_Safety"></a> **Nanomaterials_Safety** 
+<a name="Nanomaterials_Safety"></a> **Nanomaterials Safety** 
 #### If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you MUST go through Working Safely with Nanomaterials Training [Register Here](https://web.uri.edu/ehs/training_registration_form/)
 [CNT Safety Guidelines](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
 
