@@ -59,25 +59,27 @@ When you are done with a training, Click **access your completion records**. The
 - This is specifics on chemicals in our lab, where they are, and how to dispose of things, and what to do in emergencies
 - **Please go back to this document!!!** It has the links to all the chemicals in the lab, links to necessary EHS info, pictograms, forms to fill out if there is a chemical exposure, etc
 - **This is where a list of all very dangerous chemicals in our lab is. It is your right as an employee to know what hazardous chemicals are in your workplace**
-- Respond to the questions at the end of the document and record them as a doc or a PDF. Upload that to the [PPP Lab Training Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc-GkvKIAPjyHMYcQwfDuoZZfON_4pJW19Htjad9_6jw3S_nw/viewform?usp=sf_link)
+- Respond to the questions at the end of the document and record them as a doc or a PDF. Upload that to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
 <a name="PPP_Lab_Safety_Walkthrough_and_Checklist"></a> **PPP Lab Safety Walkthrough and Checklist**  
 - This walks you through where all the PPE, safety showers, first aid, SDS, chemicals, SSAs, etc. are in the lab
 - The student mentoring you/PI, or senior lab member will do this with you on your first day coming into the lab
 - [Checklist](https://docs.google.com/document/d/1plkGz0kn3ubKjOiaz8o5tnb-2ApSUXL9/edit#heading=h.gjdgxs)
+- Upload the completed checklist to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
 <a name="Liquid_Nitrogen_Training"></a> **Liquid Nitrogen Training** 
 #### If you are going to use our LN2 tanks, you MUST go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
 
-**Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://docs.google.com/forms/d/e/1FAIpQLSc-GkvKIAPjyHMYcQwfDuoZZfON_4pJW19Htjad9_6jw3S_nw/viewform?usp=sf_link)**
+**Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://forms.gle/sjj3JhxG5yAusymr8)**
 
-This has information about how we use liquid nitrogen in our lab, what materials we have here to work with it, and how to use the specific tanks we get. This is meant to be a safety training as well as a guide on how to use our tanks.
+This training has information about how we use liquid nitrogen in our lab, what materials we have here to work with it, and how to use the specific tanks we get. This is meant to be a safety training as well as a guide on how to use our tanks.
 
 #### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
 <a name="Nanomaterials_Safety"></a> **Nanomaterials Safety** 
 #### If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you MUST go through Working Safely with Nanomaterials Training [Register Here](https://web.uri.edu/ehs/training_registration_form/)
 [CNT Safety Guidelines](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
+- Upload the completion acknowledgement to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
 # Safety Trainings Reporting Required  
 <a name="Safety_Trainings_Reporting"></a> **Safety Trainings Reporting** 
