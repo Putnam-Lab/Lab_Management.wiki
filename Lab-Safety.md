@@ -69,7 +69,8 @@ When you are done with a training, Click **access your completion records**. The
 - [Checklist](https://docs.google.com/document/d/1plkGz0kn3ubKjOiaz8o5tnb-2ApSUXL9/edit#heading=h.gjdgxs)
 - Upload the completed checklist to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
-<a name="Liquid_Nitrogen_Training"></a> **Liquid Nitrogen Training** 
+<a name="Liquid_Nitrogen_Training"></a> **Liquid Nitrogen Training**  
+ 
 If you are going to use our LN2 tanks, you **MUST** go through an extra training online, as well as have a senior lab member go through using the tank with you the first time you use it. If you are using dry shippers, you must have someone fill it with you the first time you are working with one.
 
 Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](https://github.com/meschedl/PPP-Lab-Resources/blob/master/Lab_Safety_and_Training/LN2-Safety-Traning.md), and record your answers to the questions in a doc or PDF and attach to the [PPP Training Google Form](https://forms.gle/sjj3JhxG5yAusymr8)
@@ -78,8 +79,9 @@ This training has information about how we use liquid nitrogen in our lab, what 
 
 #### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
-<a name="Nanomaterials_Safety"></a> **Nanomaterials Safety** 
-#### If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you MUST go through Working Safely with Nanomaterials Training [Register Here](https://web.uri.edu/ehs/training_registration_form/)
+<a name="Nanomaterials_Safety"></a> **Nanomaterials Safety**  
+
+If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you MUST go through Working Safely with Nanomaterials Training [Register Here](https://web.uri.edu/ehs/training_registration_form/)
 [CNT Safety Guidelines](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
 - Upload the completion acknowledgement to the [PPP Lab Training Google Form]( https://forms.gle/sjj3JhxG5yAusymr8)
 
