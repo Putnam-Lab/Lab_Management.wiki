@@ -1,15 +1,11 @@
 Your **safety in our lab is our top priority**, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
 
-- [**Materials**](#Materials)
-
 # Safety Trainings Required in the PPP Labs
 [Safety Trainings Reporting](## Safety Trainings Reporting)
 
-<a name="Materials"></a> **Materials**
-
 ## These MUST be Completed Before Starting Work in the Lab
 - [**URI Initial Lab Safety**](#URI_Initial_Lab_Safety)
-- [**CITI Responsible Conduct of Research**](#CITI Trainings)
+- [**CITI Responsible Conduct of Research**](#CITI_Trainings)
 - [**CITI Lab Chemical Safety Training**](#CITI Trainings)
 - [**PPP Chemical and Waste Training**](#PPP Chemical and Waste Training)
 - [**Lab Safety Walkthough/Checklist**](#Lab Safety Walkthough/Checklist)
@@ -26,8 +22,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select "Initial: Lab Safety and Hazardous Waste Management" from the dropdown.
 - Every 12 months you need to complete "Refresher: Prudent Practices in Lab and Hazardous Waste Management" and can register on the same site.
 
-### CITI Trainings
-
+<a name="CITI_Trainings"></a> **CITI_Trainings**  
 **How to sign up for CITI trainings**  
 - Follow [these guidelines](https://web.uri.edu/research-admin/office-of-research-integrity/ori-training/citi-program/) for registering/getting a login. Note that it's University of Rhode Island you type in, without the 'The'.
 - Go to **My Courses** by clicking on the top bar
