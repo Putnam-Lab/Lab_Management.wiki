@@ -17,7 +17,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 - [**Nanomaterials Safety**](#Nanomaterials_Safety)
 
 
-## Online Training Registration Site
+#### Online Training Registration Site
 - [URI Online Safety Training Registration](https://web.uri.edu/ehs/training_registration_form/) 
 
 <a name="URI_Initial_Lab_Safety"></a> **URI Initial Lab Safety**  
