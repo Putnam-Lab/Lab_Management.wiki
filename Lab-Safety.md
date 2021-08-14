@@ -1,7 +1,11 @@
 Your **safety in our lab is our top priority**, and you have the right to know the chemicals present in our lab, their risks, and the training and skills to work with anything in the lab.  
 
+- [**Materials**](#Materials)
+
 # Safety Trainings Required in the PPP Labs
 [Safety Trainings Reporting](## Safety Trainings Reporting)
+
+<a name="Materials"></a> **Materials**
 
 ## These MUST be Completed Before Starting Work in the Lab
 - [URI Initial Lab Safety](#URI Lab Safety Online training)
