@@ -65,6 +65,8 @@ This has information about how we use liquid nitrogen in our lab, what materials
 
 #### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
+## Carbon Nano Tubes (CNTs)
+#### If you are going to work with CNTs in engineering, you MUST go through [nanoparticle training](https://web.uri.edu/ehs/files/URI-Working-Safely-With-Engineered-Nanomaterials.pdf)
 
 **Safety Trainings Reporting Required **  
 [Report Here](https://docs.google.com/forms/d/e/1FAIpQLSfqb7t7f4DylIXU1MN7aMe-l6IVSdW1Jcu8OV98iS9ONWXm6g/viewform?usp=sf_link)
