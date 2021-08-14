@@ -77,7 +77,7 @@ Go through the [PPP Specific Liquid Nitrogen Safety, Training, and Facts File](h
 
 This training has information about how we use liquid nitrogen in our lab, what materials we have here to work with it, and how to use the specific tanks we get. This is meant to be a safety training as well as a guide on how to use our tanks.
 
-#### You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
+You also must get an 80 or 100% grade on the Compressed Gas Safety section of the CITI training to be cleared to work with LN2. 
 
 <a name="Nanomaterials_Safety"></a> **Nanomaterials Safety**  
 
@@ -87,7 +87,7 @@ If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you M
 
 # Safety Trainings Reporting Required  
 <a name="Safety_Trainings_Reporting"></a> **Safety Trainings Reporting** 
-[Report Here](https://docs.google.com/forms/d/e/1FAIpQLSfqb7t7f4DylIXU1MN7aMe-l6IVSdW1Jcu8OV98iS9ONWXm6g/viewform?usp=sf_link)
+[Upload all completed trainings here](https://forms.gle/sjj3JhxG5yAusymr8)
 
 
 ### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
