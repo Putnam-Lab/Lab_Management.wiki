@@ -5,7 +5,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 
 ## These MUST be Completed Before Starting Work in the Lab
 - [**URI Initial Lab Safety**](#URI_Initial_Lab_Safety)
-- [**#CITI Trainings**](#CITI_Trainings)
+- ##[**CITI Trainings**](#CITI_Trainings)
    - [**CITI Responsible Conduct of Research**](#CITI_RCR)
    - [**CITI Lab Chemical Safety Training**](#CITI_Lab_Chemical_Safety)
    - [**CITI Compressed Gas Safety**](#CITI_Compressed_Gas_Safety)
