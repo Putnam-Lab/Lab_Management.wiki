@@ -8,11 +8,11 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 <a name="Materials"></a> **Materials**
 
 ## These MUST be Completed Before Starting Work in the Lab
-- [URI Initial Lab Safety](#URI Lab Safety Online training)
-- [CITI Responsible Conduct of Research](#CITI Trainings)
-- [CITI Lab Chemical Safety Training](#CITI Trainings)
-- [PPP Chemical and Waste Training](#PPP Chemical and Waste Training)
-- [Lab Safety Walkthough/Checklist](#Lab Safety Walkthough/Checklist)
+- [**URI Initial Lab Safety**](#URI Lab Safety Online training)
+- [**CITI Responsible Conduct of Research**](#CITI Trainings)
+- [**CITI Lab Chemical Safety Training**](#CITI Trainings)
+- [**PPP Chemical and Waste Training**](#PPP Chemical and Waste Training)
+- [**Lab Safety Walkthough/Checklist**](#Lab Safety Walkthough/Checklist)
 
 ## These MUST be done if you work with specific equipment
 - [Liquid Nitrogen Training](#Liquid Nitrogen Training)
@@ -22,7 +22,8 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 ## Online Training Registration Site
 - [URI Online Safety Training Registration](https://web.uri.edu/ehs/training_registration_form/) 
 
-<a name="URI Lab Safety Online training"></a> **URI Lab Safety Online training**
+<a name="Materials"></a> **Materials**
+<a name="URI Lab Safety Online training"></a> **URI Lab Safety Online training**  
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select "Initial: Lab Safety and Hazardous Waste Management" from the dropdown.
 - Every 12 months you need to complete "Refresher: Prudent Practices in Lab and Hazardous Waste Management" and can register on the same site.
 
