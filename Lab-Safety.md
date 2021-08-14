@@ -2,7 +2,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 
 # Safety Trainings Required in the PPP Labs
 
-## These MUST be Completely Before Starting Work in the Lab
+## These MUST be Completed Before Starting Work in the Lab
 
 - **CITI Responsible Conduct of Research**
 - **PPP Chemical and Waste Training**
