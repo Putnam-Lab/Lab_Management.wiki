@@ -37,7 +37,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
    - [URI Grad Student Union](https://www.urigau.org/)
    - [Graduate student fee payment plan](https://www.urigau.org/student-fee-payment-plan-1) and [here](https://static1.squarespace.com/static/58ee69d2197aea0b0daa9d88/t/59a6e883d2b857a0be0c7779/1504110723506/Grad-Assistant-Fee-Deferment+2017.pdf)
    - [Housing listings](https://web.uri.edu/gsa/ad_listing/)
-   - Complete required [Lab Safety Trainings](https://github.com/meschedl/PPP-Lab-Resources/tree/master/Lab_Safety_and_Training)
+   - Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 
 ### For Post-Doctoral Researchers
 - All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
@@ -46,7 +46,7 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 
 ### For Undergraduate Researchers
 - All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) please email Dr. Putnam the pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- Complete required [Lab Safety Trainings](https://github.com/meschedl/PPP-Lab-Resources/tree/master/Lab_Safety_and_Training)
+- Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - Dr. Putnam will work with you on a mentoring plan.
 
 ### Miscellaneous
