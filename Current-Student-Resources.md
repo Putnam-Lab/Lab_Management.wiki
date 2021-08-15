@@ -28,7 +28,7 @@ master's or doctoral research will be included in the proposal."_
 
 #### Committee Meetings
 
-#### Chairs
+#### Committee Chairs
 
 ##### Student Comments on Committees
 _"From my experience there was not a strict guideline for 'how to' set your committee. I did the following: (1) formal discussion with my PI to discuss committee members (2) arrive to a consensus with PI on committee members (3) assemble materials for an initial meeting (i.e. dissertation draft, powerpoint presentation) (4) reach out to ask the discussed faculty to join your committee (5) Once they agree, follow-up to schedule a formal meeting with whole committee to present dissertation direction."_
