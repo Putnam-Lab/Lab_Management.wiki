@@ -10,7 +10,7 @@
 
 
 
-<a name="Committee"></a> ## Committee 
+<a name="Committee"></a> **Committee** 
 #### Setting up your Committee
 
 #### Committee Meetings
