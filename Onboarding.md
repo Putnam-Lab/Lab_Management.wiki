@@ -29,8 +29,11 @@ Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/raw/master/Onboarding/Graduate_Individual_Development_Plan_IDP.docx)
+#### Office Space
 - Graduate student offices are either on the first floor in room 167 or on the fourth floor (452). Send Dr. Putnam a request for a desk space.
-- Obtain your student ID card from URI.
+#### Building and Lab access
+- Obtain your student ID card from URI. Email Dr. Putnam with your ID number and request access to 180, 190, Loading Dock, and your office number.
+#### BES graduate school program information
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
    - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
    - [URI master's degree requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/masters-degree-requirements/)
@@ -46,12 +49,14 @@ Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc
    - [URI Grad Student Union](https://www.urigau.org/)
    - [Graduate student fee payment plan](https://www.urigau.org/student-fee-payment-plan-1) and [here](https://static1.squarespace.com/static/58ee69d2197aea0b0daa9d88/t/59a6e883d2b857a0be0c7779/1504110723506/Grad-Assistant-Fee-Deferment+2017.pdf)
    - [Housing listings](https://web.uri.edu/gsa/ad_listing/)
-   - Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 
 ### For Post-Doctoral Researchers
-- All post-docs need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) upload completion certificate [here](https://forms.gle/sjj3JhxG5yAusymr8). For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- All post-docs need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)  
 - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Postdoc_Individual_Development_Plan_IDP.docx)
-- Complete required [Lab Safety Trainings](https://github.com/meschedl/PPP-Lab-Resources/tree/master/Lab_Safety_and_Training)
+#### Office Space
+- Postdoc offices are on the fourth floor. Send Dr. Putnam a request for a desk space.
+#### Building and Lab access
+- Obtain your ID card from URI. Email Dr. Putnam with your ID number and request access to 180, 190, Loading Dock, and your office number.
 
 ### For Undergraduate Researchers
 - All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) [here](https://forms.gle/sjj3JhxG5yAusymr8). For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
@@ -69,3 +74,5 @@ The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can he
 
 The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is the aquarium tank space for the synthetic coral project. Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
 ![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
+
+##
