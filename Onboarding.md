@@ -69,10 +69,15 @@ Getting connected to the [URI WiFi](https://its.uri.edu/services/945d4e6e7d85262
 ### URI Listservs
 Signing up for listservs. Use [this link](https://listserv.uri.edu/scripts/wa-URIEDU.exe?INDEX&INDEX). Using your URI email address, register a password. Navigate to “LISTSERV Archives” on the left menu. Search by list name or title. If you are a grad student you should sign up for CELSBES and GRADSCHL. Click on the title of the list you would like to subscribe to. Click on the box on the top left with the three lines running through the center. Click “Subscribe or Unsubscribe”. Enter your name and hit subscribe. You will be sent a confirmation email. Click the link in the email to confirm your subscription.
 
-### CBLS Lab
+### CBLS Molecular and Organismal Lab
 The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
 
-The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is the aquarium tank space for the synthetic coral project. Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
+The main molecular and organismal lab space is in CBLS 180 and 190.Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
 ![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
 
-##
+### CBLS Molecular and Organismal Lab
+ On the lower level in room 92 is the aquarium tank space for coral culture, desk for organismal work, and an incubator for coral culture.
+![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
+
+### GSO Wetlab
+![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
