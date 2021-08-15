@@ -18,15 +18,19 @@ All Putnam Lab members are expected to keep an online laboratory notebook, see t
 ##Lab Communication  
 
 ### Slack  
+Email Dr. Putnam and request to be added to the Lab Slack Group. 
 
 ### Lab Calendar  
+Email Dr. Putnam and request to be added to the Lab Calendar. 
 
 ### Lab Github  
+Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Email Dr. Putnam with your Github username and request to be added to the Lab Github Group.  
 
 ### For Graduate Students (Master's and PhD students)
-- All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) upload pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- - You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/raw/master/Onboarding/Graduate_Individual_Development_Plan_IDP.docx)
-- Graduate student offices are either on the first floor in room 167 or on the fourth floor (452)
+- All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- You will need to complete an [Individual Development Plan](https://github.com/Putnam-Lab/Lab_Management/raw/master/Onboarding/Graduate_Individual_Development_Plan_IDP.docx)
+- Graduate student offices are either on the first floor in room 167 or on the fourth floor (452). Send Dr. Putnam a request for a desk space.
+- Obtain your student ID card from URI.
 - Additional information about the BES graduate school program can be found [here](https://web.uri.edu/cels-gradprograms/bes/) as well as:
    - [URI PhD requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/ph-d-requirements/)
    - [URI master's degree requirements](https://web.uri.edu/graduate-school/academics/graduate-degree-requirements/masters-degree-requirements/)
