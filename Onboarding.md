@@ -15,7 +15,7 @@ All lab members **must** read and sign the [Putnam Lab Agreement Document](https
 ## Electronic Lab Notebooks  
 All Putnam Lab members are expected to keep an online laboratory notebook, see the [Electronic Lab Notebook wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) for all information. 
 
-##Lab Communication  
+## Lab Communication  
 
 ### Slack  
 Email Dr. Putnam and request to be added to the Lab Slack Group. 
