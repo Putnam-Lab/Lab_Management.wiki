@@ -6,9 +6,11 @@
 - [**Grad School Forms**](#Grad_Forms)
 - [**Funding Opportunities**](#Funding_Opportunities)
 
-<a name="Milestones"></a> **Milestones and Timelines**   
+<a name="Milestones"></a> **Milestones and Timelines**    
 - Current [BES requirements](https://web.uri.edu/cels-gradprograms/bes/requirements/)
 
+[MS Milestones and Timeline](https://github.com/Putnam-Lab/Lab_Management/raw/master/images/MS_Timeline.png)  
+[Phd Milestones and Timeline](https://github.com/Putnam-Lab/Lab_Management/raw/master/images/PhD_Timeline.png)  
 
 <a name="Proposal"></a> **Proposal Expectations**    
 #### Purpose
