@@ -19,6 +19,13 @@ and demonstrate the ability to plan and outline an acceptable research project. 
 here should assure the student that all information necessary for the satisfactory evaluation of the plans for
 master's or doctoral research will be included in the proposal."_ 
 
+#### Expectations
+- Contains a review of the literature
+- Identifies knowledge gaps in the field
+- Contains a biological and mechanistic hypothesis
+- Identifies necessary methods and anticipated statistics
+- Contains preliminary data 
+
 #### Format
 - Information for and Format of [Proposal](https://web.uri.edu/graduate-school/files/ThesisDissertationProcessRevised_04_30_2018.pdf)  
 - Dr. Putnam also requires a completed [Budget Form](https://web.uri.edu/research-admin/files/Budget-Template-3-Years-Without-Match-REV12-16-2020.xlsx)  
