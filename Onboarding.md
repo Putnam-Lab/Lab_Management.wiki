@@ -1,22 +1,27 @@
-## Welcome to the Putnam Lab! Here are our resources to get you onboarded in the lab!
+# Welcome to the Putnam Lab! Here are our resources to get you onboarded in the lab!
 
 **What is onboarding?** The dictionary definition is : "the action or process of integrating a new employee into an organization or familiarizing a new customer or client with one's products or services."  
 In terms of our lab, the purpose of onboarding is to get you familiar with the specifics of the Putnam Lab, and what is expected of you as a member of the lab and as a part of the greater URI community. 
 
-### General Lab Information
+## Lab Mission  
 The Putnam Lab has the overarching goal aiming for **integrative, rigorous, and collaborative** research.   
 The Putnam Lab also believes that the scientific endeavor is best served by transparent and reproducible work. We all share the goal to participate in open science and share not only outcomes but process.  
 
+## Code of Conduct  
 As a member of the lab you must also follow the [URI Student Code of Conduct](https://web.uri.edu/studentconduct/), and this applies to all levels of students and all staff as a part of this lab and the URI community.  
 
 All lab members **must** read and sign the [Putnam Lab Agreement Document](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/Annual_Putnam_Lab_Agreement.pdf) when joining the lab. Inside you will find expectations for being a lab remember as well as the expectations of Dr. Putnam as a mentor. It also includes a **Code of Conduct** that is very important that we all follow to keep a collaborative, constructive, and conscientious atmosphere. This is a living document, so if you feel that there should be changes please bring it up with Dr. Putnam.  
 
+## Electronic Lab Notebooks  
 All Putnam Lab members are expected to keep an online laboratory notebook, see the [Electronic Lab Notebook wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Electronic-Lab-Notebooks) for all information. 
 
-The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
+##Lab Communication  
 
-The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is the aquarium tank space for the synthetic coral project. Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
-![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
+### Slack  
+
+### Lab Calendar  
+
+### Lab Github  
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) upload pdf of the completion certificate. For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
@@ -49,8 +54,14 @@ The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is 
 - Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
 - Dr. Putnam will work with you on a mentoring plan.
 
-### Miscellaneous
-
+### URI WIFI
 Getting connected to the [URI WiFi](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/) can be a process. You want to be connected to the URI Secure network [see here](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/). Additionally you can go to the IT office in the library LL19, which is on the bottom floor. They can connect your phone and your computer. 
 
+### URI Listservs
 Signing up for listservs. Use [this link](https://listserv.uri.edu/scripts/wa-URIEDU.exe?INDEX&INDEX). Using your URI email address, register a password. Navigate to “LISTSERV Archives” on the left menu. Search by list name or title. If you are a grad student you should sign up for CELSBES and GRADSCHL. Click on the title of the list you would like to subscribe to. Click on the box on the top left with the three lines running through the center. Click “Subscribe or Unsubscribe”. Enter your name and hit subscribe. You will be sent a confirmation email. Click the link in the email to confirm your subscription.
+
+### CBLS Lab
+The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
+
+The main wet lab space is in CBLS 180 and 190. On the lower level in room 92 is the aquarium tank space for the synthetic coral project. Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
+![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
