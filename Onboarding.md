@@ -59,8 +59,8 @@ Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc
 - Obtain your ID card from URI. Email Dr. Putnam with your ID number and request access to 180, 190, Loading Dock, and your office number.
 
 ### For Undergraduate Researchers
-- All undergraduate students need to complete the [Responsible Conduct of Research CITI Training](https://web.uri.edu/research-admin/office-of-research-integrity/responsible-conduct-research/) [here](https://forms.gle/sjj3JhxG5yAusymr8). For other lab safety trainings, see the the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
-- Complete required Lab Safety Trainings[Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- Complete required Lab Safety Trainings [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
+- Email Dr. Putnam with your ID number and request access to 180, 190, and Loading Dock. 
 - Dr. Putnam will work with you on a mentoring plan.
 
 ### URI WIFI
