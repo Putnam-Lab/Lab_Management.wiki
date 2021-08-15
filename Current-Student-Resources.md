@@ -1,10 +1,14 @@
-
+- [**Milestones and Timelines**](#Milestones)
 - [**Proposal**](#Proposal)
 - [**Committee**](#Committee)
 - [**Qualifying Exam**](#Qualifying_Exam)
 - [**Comprehensive Exam**](#Comprehensive_Exam)
 - [**Grad School Forms**](#Grad_Forms)
 - [**Funding Opportunities**](#Funding_Opportunities)
+
+<a name="Milestones"></a> **Milestones and Timelines**   
+- Current [BES requirements](https://web.uri.edu/cels-gradprograms/bes/requirements/)
+
 
 <a name="Proposal"></a> **Proposal Expectations**    
 #### Purpose
