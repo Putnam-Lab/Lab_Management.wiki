@@ -1,11 +1,11 @@
-# Welcome to the Putnam Lab! Here are our resources to get you onboarded in the lab!
+# Welcome to the Putnam Lab!   
+Here are our resources to get you onboarded in the lab!
 
 **What is onboarding?** The dictionary definition is : "the action or process of integrating a new employee into an organization or familiarizing a new customer or client with one's products or services."  
 In terms of our lab, the purpose of onboarding is to get you familiar with the specifics of the Putnam Lab, and what is expected of you as a member of the lab and as a part of the greater URI community. 
 
 ## Lab Mission  
-The Putnam Lab has the overarching goal aiming for **integrative, rigorous, and collaborative** research.   
-The Putnam Lab also believes that the scientific endeavor is best served by transparent and reproducible work. We all share the goal to participate in open science and share not only outcomes but process.  
+The Putnam Lab has the overarching goal aiming for **integrative, rigorous, equitable, and collaborative** research. The Putnam Lab also believes that the scientific endeavor is best served by transparent and reproducible work. We all share the goal to participate in open science and share not only outcomes but process.  
 
 ## Code of Conduct  
 As a member of the lab you must also follow the [URI Student Code of Conduct](https://web.uri.edu/studentconduct/), and this applies to all levels of students and all staff as a part of this lab and the URI community.  
