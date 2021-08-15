@@ -18,13 +18,14 @@
 #### Chairs
 
 ##### Student Comments on Committees
-"From my experience there was not a strict guideline for 'how to' set your committee. I did the following: (1) formal discussion with my PI to discuss committee members (2) arrive to a consensus with PI on committee members (3) assemble materials for an initial meeting (i.e. dissertation draft, powerpoint presentation) (4) reach out to ask the discussed faculty to join your committee (5) Once they agree, follow-up to schedule a formal meeting with whole committee to present dissertation direction."
-"In addition to Dr. Putnam, you need one INSIDE (the same department as Dr. Putnam, i.e. Biological Sciences) and one OUTSIDE (a different department as Dr. Putnam, e.g. FAVS, CMB, NRS, etc) committee member. This forms your CORE committee. You should email perspective committee members that align with your research/professional goals to set up a meeting. Once you have decided, initiate the grad form 'Establishment of a Doctoral Committee.' "
+_"From my experience there was not a strict guideline for 'how to' set your committee. I did the following: (1) formal discussion with my PI to discuss committee members (2) arrive to a consensus with PI on committee members (3) assemble materials for an initial meeting (i.e. dissertation draft, powerpoint presentation) (4) reach out to ask the discussed faculty to join your committee (5) Once they agree, follow-up to schedule a formal meeting with whole committee to present dissertation direction."_
+
+_"In addition to Dr. Putnam, you need one INSIDE (the same department as Dr. Putnam, i.e. Biological Sciences) and one OUTSIDE (a different department as Dr. Putnam, e.g. FAVS, CMB, NRS, etc) committee member. This forms your CORE committee. You should email perspective committee members that align with your research/professional goals to set up a meeting. Once you have decided, initiate the grad form 'Establishment of a Doctoral Committee.' "_
 
 <a name="Qualifying_Exam"></a> **Qualifying Exam Expectations**  
 
 #### About the Qualifying Exam:
-"You only need to complete a qualifying exam if you do not have a master's degree. This exam can be any format that the major professor decides on. Some examples of qualifying exams are: a presentation of your dissertation proposal, a review paper/manuscript, or a proposal that could be submitted for funding. Once you have confirmed the format, schedule a time and room with your committee members. This exam has to be a minimum of 2 hours. If you passed, Hollie has to initiate the grad form "Results of Qualifying Examination". I find it helpful to fill out the student information, save or screenshot the form, and send it to Dr. Putnam to help her initiate the form."
+You will need to complete a qualifying exam if you do not have a master's degree. This exam can be any format that the major professor decides on. Some examples of qualifying exams are: a presentation of your dissertation proposal, a review paper/manuscript, or a proposal that could be submitted for funding. Once you have confirmed the format with Dr. Putnam, schedule a time and room with your committee members. This exam has to be a minimum of 2 hours. If you passed, Dr. Putnam has to initiate the grad form "Results of Qualifying Examination". 
 
 <a name="Comprehensive_Exam"></a> **Comprehensive Exam Expectations** 
 
