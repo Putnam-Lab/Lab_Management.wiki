@@ -24,7 +24,10 @@ Email Dr. Putnam and request to be added to the Lab Slack Group.
 Email Dr. Putnam and request to be added to the Lab Calendar. 
 
 ### Lab Github  
-Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Email Dr. Putnam with your Github username and request to be added to the Lab Github Group.  
+Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Email Dr. Putnam with your Github username and request to be added to the Lab Github Group. 
+
+## Lab Computing
+Follow these instructions for [URI HPC access](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_%26_Coding/Putnam_Lab_Node/putnamlab_node_access.md) 
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
