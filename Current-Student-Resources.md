@@ -6,10 +6,22 @@
 - [**Grad School Forms**](#Grad_Forms)
 - [**Funding Opportunities**](#Funding_Opportunities)
 
-<a name="Proposal"></a> **Proposal Expectations**  
+<a name="Proposal"></a> **Proposal Expectations**    
+#### Purpose
+_"A thesis proposal states a problem to be investigated and describes how the research will be
+performed and reported. An approved thesis proposal, documents an agreement between the student, the
+academic department, and the graduate school regarding the contents of a satisfactory thesis or dissertation.
+Approval signifies that it meets the standards of the University of Rhode Island for the desired degree. The
+preparation and writing of the thesis are of utmost importance and must comply with the agreed-upon research.
+Although the student is expected to seek guidance in the choice of topic and the method of solving the problem
+involved, responsibility for the proposal lies with the student who will, as much as possible, work independently
+and demonstrate the ability to plan and outline an acceptable research project. Adherence to the guidelines given
+here should assure the student that all information necessary for the satisfactory evaluation of the plans for
+master's or doctoral research will be included in the proposal."_ 
 
-
-Complete a [Budget Form](https://web.uri.edu/research-admin/files/Budget-Template-3-Years-Without-Match-REV12-16-2020.xlsx)
+#### Format
+- Information for and Format of [Proposal](https://web.uri.edu/graduate-school/files/ThesisDissertationProcessRevised_04_30_2018.pdf)  
+- Dr. Putnam also requires a completed [Budget Form](https://web.uri.edu/research-admin/files/Budget-Template-3-Years-Without-Match-REV12-16-2020.xlsx)  
 
 <a name="Committee"></a> **Committee** 
 #### Setting up your Committee
