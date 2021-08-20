@@ -13,7 +13,7 @@ Credit: This notebook is built with Jekyll Now forked from Barry Clark https://g
 - [Forking and customizing notebook repository instructions](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
 - [Making online notebook protocol](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Github-Notebook-Protocol.md)
 - [Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Protocol-Post-Template.md)
-- [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Sample-Processing.md)
+- [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Sample-Processing.md)
 
 Our notebooks are written in markdown format. Here are some resources on how to write with markdown syntax:
 - [Markdown cheat sheet](https://www.markdownguide.org/cheat-sheet/)
