@@ -10,7 +10,7 @@ Credit: This notebook is built with Jekyll Now forked from Barry Clark https://g
 
 **How to set up your online lab notebook**
 
-- [Forking and customizing notebook repository instructions](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
+- [Forking and customizing notebook repository instructions](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resources/Laboratory_Notebooks/Forked-Lab-Notebook-and%20Posts.md)
 - [Making online notebook protocol](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Github-Notebook-Protocol.md)
 - [Template for writing a protocol in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Protocol-Post-Template.md)
 - [Template for writing a sample processing post in your notebook](https://github.com/Putnam-Lab/Lab_Management/blob/master/Lab_Resourses/Laboratory_Notebooks/Sample-Processing.md)
