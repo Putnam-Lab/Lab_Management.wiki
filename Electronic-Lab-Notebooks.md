@@ -29,6 +29,7 @@ You write a markdown file in a text editor application. Here are some options:
 **Links to All the Putnam Lab Notebooks**
 
 [Hollie Putnam](https://hputnam.github.io/Putnam_Lab_Notebook/)  
+[Kristina Terpis](https://kterpis.github.io/Putnam_Lab_Notebook/)  
 [Maggie Schedl](https://meschedl.github.io/MESPutnam_Open_Lab_Notebook/)  
 [Tejashree Modak](https://tejashree1modak.github.io/TM_Putnam_Lab_Notebook/)  
 [Ariana Huffmyer](https://ahuffmyer.github.io/ASH_Putnam_Lab_Notebook/)  
@@ -39,5 +40,5 @@ You write a markdown file in a text editor application. Here are some options:
 [Dennis Conetta](https://dconetta.github.io/DAC_Putnam_Lab_Notebook/)  
 [Erin Chille](https://echille.github.io/E.-Chille-Open-Lab-Notebook/)  
 [Jill Ashey](https://jillashey.github.io/JillAshey_Putnam_Lab_Notebook/)  
-[Danielle Becker](https://daniellembecker.github.io/DanielleBecker_Lab_Notebook/)
+[Danielle Becker](https://daniellembecker.github.io/DanielleBecker_Lab_Notebook/)  
 [Lauren Zane]()
