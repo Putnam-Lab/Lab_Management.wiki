@@ -88,3 +88,8 @@ On the lower level of CBLS in room 92 is supply and field gear storage.
 
 ### GSO Wetlab
 ![](https://github.com/Putnam-Lab/Lab_Management/raw/master/images/GSO_Blount_104.png)
+
+### Responsible Employee Conduct for Title IX
+[URI Responsible Employee Info Sheet](https://web.uri.edu/affirmativeaction/files/URI-Responsible-Employee-Info-Sheet.pdf)
+[Reporting Link](https://cm.maxient.com/reportingform.php?UnivofRhodeIsland&layout_id=40)
+The University of Rhode Island seeks to maintain a working and learning community free from any form of sexual harassment of any member of the URI Community, including sexual violence of any kind. Under RI Council on Postsecondary Education Sexual Harassment and Sexual Violence Policy, all employees who witness or receive a disclosure of all actual, suspected, or alleged incidents of sexual violence, relationship violence or stalking involving any member of the URI Community, must immediately report it to the URI Title IX Office in the Office of Affirmative Action (AA) (Note office location & contact information below). This allows the University to offer a range of resources and options to impacted students. Employees who are empowered by law to maintain confidentiality are Health Services, Counseling Center and Pastoral/Chaplain Services are exempted from reporting.
