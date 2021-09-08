@@ -124,7 +124,7 @@ You will not be able to start the ABD process until the above forms are complete
 
 ## <a name="Funding_Opportunities"></a> **Funding Opportunities** 
 
-### URI Funding Opportunities
+#### URI Funding Opportunities
 
 [External Fellowship and Grant list from URI Grad School](https://web.uri.edu/graduate-school/external-fellowships/)
 
