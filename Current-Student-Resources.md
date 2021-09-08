@@ -78,7 +78,7 @@ _"About 2 months prior to your expected comprehensive exam date, meet with your 
 
 <a name="Grad_Forms"></a> **Graduate School Forms**   
 
-# URI BES EMB Forms and Timeline
+### URI BES EMB Forms and Timeline
 
 URI Graduate School forms: [airslate](https://web.uri.edu/graduate-school/forms/).  Select the Doctoral tab for relevant forms.
 
@@ -88,7 +88,7 @@ Email: gradforms@etal.uri.edu
 
 2021 EMB Coordinator: Jon Puritz | jpuritz@uri.edu
 
-## Ph.D. Track
+### Ph.D. Track
 
 **Every** spring semester: [Annual Report](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/CELS_Annual_Report_Form.pdf) due. This is an individual PDF found on the link above and not on airslate yet. After filling out form (make sure to complete all sections and sign), send it to Hollie for approval and her signatgure, then you will need to send it to the current EMB coordinator for another signature, finally you will send the completed document to Linda Murray | linda_murray@uri.edu. 
 
@@ -122,7 +122,7 @@ You will not be able to start the ABD process until the above forms are complete
 - "[Request to Schedule an Oral Defense](https://uri.airslate.com/dm/edit/B998F0E3-1100-0000-0000BA29/0B0C4A3B-A800-0000-0000C9C1/51DA4D9D-3310-0000-000021F6?embedded=false&flowId=B998F0E3-1100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=1308731027864789%3A4584968972545935%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118297515000&xRequestId=816385c58ba1b9698b5bb5e887affd58)" on airslate   
 - "[Doctor of Philosophy Dissertation Signature/ Approval Page](https://web.uri.edu/graduate-school/files/Doctor-of-Philosophy-Dissertation.pdf)"
 
-<a name="Funding_Opportunities"></a> **Funding Opportunities** 
+## <a name="Funding_Opportunities"></a> **Funding Opportunities** 
 
 ### URI Funding Opportunities
 
