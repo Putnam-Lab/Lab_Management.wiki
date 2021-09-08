@@ -76,9 +76,9 @@ The exam will focus on the student's answers for the written exam and areas that
 ##### Student Comments on the Comprehensive Exam:
 _"About 2 months prior to your expected comprehensive exam date, meet with your committee members to discuss their written comprehensive exam format and study materials. Each professor can have different formats (open/closed book) with different time limits. You will need an additional outside committee member to serve as your chair. They will not give you a written examination, however they will ask you questions based on your dissertation proposal during your oral examination. Once dates and exam styles are confirmed, fill out the "Request to schedule Written and Oral Comprehensive Exam" form. Do this at least 2 weeks before the exam. Once the written examinations are done, have Dr. Putnam initiate the "Results of Written Comprehensive Exam" form. If you passed, proceed to the oral part of the exam ~2 weeks after. Once the oral examinations are done, the graduate school will send out the "Results of Oral comprehensive exam" form."_
 
-<a name="Grad_Forms"></a> **Graduate School Forms**   
+### <a name="Grad_Forms"></a> **Graduate School Forms**   
 
-### URI BES EMB Forms and Timeline
+#### URI BES EMB Forms and Timeline
 
 URI Graduate School forms: [airslate](https://web.uri.edu/graduate-school/forms/).  Select the Doctoral tab for relevant forms.
 
@@ -88,11 +88,11 @@ Email: gradforms@etal.uri.edu
 
 2021 EMB Coordinator: Jon Puritz | jpuritz@uri.edu
 
-### Ph.D. Track
+#### Ph.D. Track
 
 **Every** spring semester: [Annual Report](https://github.com/Putnam-Lab/Lab_Management/blob/master/Onboarding/CELS_Annual_Report_Form.pdf) due. This is an individual PDF found on the link above and not on airslate yet. After filling out form (make sure to complete all sections and sign), send it to Hollie for approval and her signatgure, then you will need to send it to the current EMB coordinator for another signature, finally you will send the completed document to Linda Murray | linda_murray@uri.edu. 
 
-### Pre-Exams (Year 1-2)
+#### Pre-Exams (Year 1-2)
 
 There are no forms needed to schedule Qualifying or Comprehensive Exams anymore.
 
@@ -103,7 +103,7 @@ There are no forms needed to schedule Qualifying or Comprehensive Exams anymore.
 - "[Program of Study](https://uri.airslate.com/dm/edit/6D0DFDE7-5100-0000-0000BA29/CF62473B-A800-0000-0000C9C1/7AD6769D-3310-0000-000021F6?embedded=false&flowId=6D0DFDE7-5100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=5360268233925061%3A8687893474725479%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118192612000&xRequestId=07aac68103597dca7a9b429efe7dac10)" on airslate. I would recommend completing this form when all classes and credit requirements are done. Otherwise you will have to keep submitting updated copies of this.     
 - I had to submit a successful completion of qualifying exam form but I no longer see this on the airslate forms page. Check with the graduate school to double check this requirement.
 
-### Post-Comprehensive Exams (Year ~3)
+#### Post-Comprehensive Exams (Year ~3)
 
 Once you've completed comprehensive exams, complete the following:  
 - "[Dissertation Proposal Approval Form](https://web.uri.edu/graduate-school/files/dissertation_approval_form.pdf)" on airslate. Science ethics training needs to be completed prior to filling out this form. Email this completed form and a PDF copy of your dissertation proposal to gradforms@etal.uri.edu. There is no need to turn in hard copies anymore. The dean of the graduate school then reads and approves all proposals.  
@@ -111,12 +111,12 @@ Once you've completed comprehensive exams, complete the following:
 
 You will not be able to start the ABD process until the above forms are completed.
 
-### 'All But Dissertation' Status (Year ~4-5)
+#### 'All But Dissertation' Status (Year ~4-5)
 
 - "[All But Dissertation Status Agreement (ABD)](https://uri.airslate.com/dm/edit/0008DC45-5100-0000-0000BA29/F77DE83B-A800-0000-0000C9C1/4DD1CA9D-3310-0000-000021F6?embedded=false&flowId=0008DC45-5100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=2079153171771688%3A5567845150676400%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118244002000&xRequestId=7bb3c81662f565e45bb919b4b79a3fd6)" on airslate  
 - Enroll in only 3 credits of BES699 with Hollie.
 
-### About to Graduate (WOO!)
+#### About to Graduate (WOO!)
 
 - "[Nomination for Graduation Form – PhD](https://uri.airslate.com/dm/edit/79F05081-7100-0000-0000BA29/FDD3F93B-A800-0000-0000C9C1/5BA8CC9D-3310-0000-000021F6?embedded=false&flowId=79F05081-7100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=2664327162085818%3A2725125406922433%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118272939000&xRequestId=1e3c3320702e1bbf435f89bfc2745c29)" on airslate  
 - "[Request to Schedule an Oral Defense](https://uri.airslate.com/dm/edit/B998F0E3-1100-0000-0000BA29/0B0C4A3B-A800-0000-0000C9C1/51DA4D9D-3310-0000-000021F6?embedded=false&flowId=B998F0E3-1100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=1308731027864789%3A4584968972545935%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118297515000&xRequestId=816385c58ba1b9698b5bb5e887affd58)" on airslate   
