@@ -15,7 +15,8 @@
 ## PhD Milestones and Timeline Expectations  
 ![Phd Milestones and Timeline](https://github.com/Putnam-Lab/Lab_Management/raw/master/images/PhD_Timeline.png)  
 
-<a name="Proposal"></a> **Proposal Expectations**    
+### <a name="Proposal"></a> **Proposal Expectations**    
+
 #### Purpose
 _"A thesis proposal states a problem to be investigated and describes how the research will be
 performed and reported. An approved thesis proposal, documents an agreement between the student, the
@@ -39,7 +40,8 @@ master's or doctoral research will be included in the proposal."_
 - Information for and Format of [Proposal](https://web.uri.edu/graduate-school/files/ThesisDissertationProcessRevised_04_30_2018.pdf)  
 - Dr. Putnam also requires a completed [Budget Form](https://web.uri.edu/research-admin/files/Budget-Template-3-Years-Without-Match-REV12-16-2020.xlsx)  
 
-<a name="Committee"></a> **Committee** 
+### <a name="Committee"></a> **Committee** 
+
 #### Setting up your Committee
 
 #### Committee Meetings
@@ -51,12 +53,12 @@ _"From my experience there was not a strict guideline for 'how to' set your comm
 
 _"In addition to Dr. Putnam, you need one INSIDE (the same department as Dr. Putnam, i.e. Biological Sciences) and one OUTSIDE (a different department as Dr. Putnam, e.g. FAVS, CMB, NRS, etc) committee member. This forms your CORE committee. You should email perspective committee members that align with your research/professional goals to set up a meeting. Once you have decided, initiate the grad form 'Establishment of a Doctoral Committee.' "_
 
-<a name="Qualifying_Exam"></a> **Qualifying Exam Expectations**  
+### <a name="Qualifying_Exam"></a> **Qualifying Exam Expectations**  
 
 #### About the Qualifying Exam:
 You will need to complete a qualifying exam if you do not have a master's degree. This exam can be any format that the major professor decides on. Some examples of qualifying exams are: a presentation of your dissertation proposal, a review paper/manuscript, or a proposal that could be submitted for funding. Once you have confirmed the format with Dr. Putnam, schedule a time and room with your committee members. This exam has to be a minimum of 2 hours. If you passed, Dr. Putnam has to initiate the grad form "Results of Qualifying Examination". 
 
-<a name="Comprehensive_Exam"></a> **Comprehensive Exam Expectations** 
+### <a name="Comprehensive_Exam"></a> **Comprehensive Exam Expectations** 
 
 #### Role of the Comprehensive Exam 
 The comprehensive examination is a critical part of a PhD program. You should not view it simply as a bureaucratic hurdle to pass over on your way to the dissertation. Instead, before embarking on narrowly focused dissertation work, the comprehensive examination establishes that you have the broad familiarity and expertise with the field that is the mark of a doctoral education. It is the checkpoint that confirms that you are ready to pass from being a student to a scholar. The process of preparing for the comprehensive exam should help you organize and reflect on the variety of things you have learned over the past few years. While to this point, each of your seminars has been a distinct learning experience, you now have the opportunity to think about how your interdisciplinary work in international studies fits together. Preparation for the comprehensive exam should help you become better able to integrate and utilize the knowledge you have gained in your graduate study. It is also critically important for embarking on the dissertation. The best dissertations are effectively connected to the central questions and literature of the field. Unless you have developed an integrated overview of the field you will not have the necessary foundation for dissertation work. This written exam process allows the committee insight into your capacity for integration, synthesis, and expression of your knowledge around particular research topics/questions. It then enables us to more effectively guide you and challenge you in the rest of the dissertation process.
@@ -78,7 +80,7 @@ _"About 2 months prior to your expected comprehensive exam date, meet with your 
 
 ### <a name="Grad_Forms"></a> **Graduate School Forms**   
 
-#### URI BES EMB Forms and Timeline
+#### **URI BES EMB Forms and Timeline**
 
 URI Graduate School forms: [airslate](https://web.uri.edu/graduate-school/forms/).  Select the Doctoral tab for relevant forms.
 
@@ -98,7 +100,7 @@ There are no forms needed to schedule Qualifying or Comprehensive Exams anymore.
 
 - "[Establishment of a Committee](https://uri.airslate.com/dm/edit/D045884B-2200-0000-0000BA29/9F09D63B-A800-0000-0000C9C1/E0F9859D-3310-0000-000021F6?embedded=false&flowId=D045884B-2200-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=0688257064685449%3A1320577525011801%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118160290000&xRequestId=53aac1cd9bfb431c49d6fb366108621e)" on airslate. You will likely start with 3 committee members and add a fourth member after written comprehensive to start for oral comprehensive exams.
 
-### Post-Qualifying Exams (Year ~2-3)
+#### Post-Qualifying Exams (Year ~2-3)
 
 - "[Program of Study](https://uri.airslate.com/dm/edit/6D0DFDE7-5100-0000-0000BA29/CF62473B-A800-0000-0000C9C1/7AD6769D-3310-0000-000021F6?embedded=false&flowId=6D0DFDE7-5100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=5360268233925061%3A8687893474725479%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118192612000&xRequestId=07aac68103597dca7a9b429efe7dac10)" on airslate. I would recommend completing this form when all classes and credit requirements are done. Otherwise you will have to keep submitting updated copies of this.     
 - I had to submit a successful completion of qualifying exam form but I no longer see this on the airslate forms page. Check with the graduate school to double check this requirement.
@@ -122,7 +124,7 @@ You will not be able to start the ABD process until the above forms are complete
 - "[Request to Schedule an Oral Defense](https://uri.airslate.com/dm/edit/B998F0E3-1100-0000-0000BA29/0B0C4A3B-A800-0000-0000C9C1/51DA4D9D-3310-0000-000021F6?embedded=false&flowId=B998F0E3-1100-0000-0000BA29&linkAsync=true&role_order=1&tracing_headerValue=1308731027864789%3A4584968972545935%3A0%3A1&tracing_name=openPublicLink&tracing_startTime=1631118297515000&xRequestId=816385c58ba1b9698b5bb5e887affd58)" on airslate   
 - "[Doctor of Philosophy Dissertation Signature/ Approval Page](https://web.uri.edu/graduate-school/files/Doctor-of-Philosophy-Dissertation.pdf)"
 
-## <a name="Funding_Opportunities"></a> **Funding Opportunities** 
+### <a name="Funding_Opportunities"></a> **Funding Opportunities** 
 
 #### URI Funding Opportunities
 
