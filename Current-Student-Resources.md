@@ -129,8 +129,10 @@ You will not be able to start the ABD process until the above forms are complete
 #### URI Funding Opportunities
 
 [External Fellowship and Grant list from URI Grad School](https://web.uri.edu/graduate-school/external-fellowships/)
+[WDHOF](https://www.wdhof.org/scholarships/sponsorship)
+[Zale Perry](https://www.auas-nogi.org/applications)
 
-#### Other Funding Opportunitie
+#### Other Funding Opportunities
 
 [ICRS Student Chapter Scholarships Page](https://www.coralreefstudents.org/scholarships)
 
