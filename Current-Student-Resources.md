@@ -139,5 +139,15 @@ You will not be able to start the ABD process until the above forms are complete
 
 
 <a name="Assistantship_Requirements"></a> **Assistantship Requirements and Benefits**    
-[Teaching Assistantship Contract](https://web.uri.edu/graduate-school/files/GTA-Appointment-Letter-2021-2022.pdf)
-[All Graduate Assistantships](https://web.uri.edu/graduate-school/files/21-22-Assistantship-Memo-.pdf)
+[Graduate Teaching Assistantship Contract](https://web.uri.edu/graduate-school/files/GTA-Appointment-Letter-2021-2022.pdf)
+[Graduate Research Assistantship Contract](https://web.uri.edu/graduate-school/files/GRA-Appointment-Letter-2021-2022.pdf)
+[Graduate Administrative Assistantship Contract](https://web.uri.edu/graduate-school/files/GAA-Appointment-Letter-2021-2022.pdf)
+[All Graduate Assistantships Info on benefits and requirements](https://web.uri.edu/graduate-school/files/21-22-Assistantship-Memo-.pdf)
+
+_**Vacation, sick days, and unpaid leave for Assistantships**_  
+- a maximum of 4 sick days a semester. You are required to have a Dr's note for 3 or more sick days in a row
+- no accrued vacation time
+- The academic year consists of thirty-eight weeks. Academic Year and Spring Semester Graduate Assistants are entitled to two weeks unpaid leave agreed to in advance with the immediate supervisor.
+
+*For any TA absences you must arrange a trained replacement and work with your course Professor of record to help arrange a request for pay from the Department of the class you teach.
+
