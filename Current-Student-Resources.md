@@ -149,5 +149,5 @@ _**Vacation, sick days, and unpaid leave for Assistantships**_
 - no accrued vacation time
 - The academic year consists of thirty-eight weeks. Academic Year and Spring Semester Graduate Assistants are entitled to two weeks unpaid leave agreed to in advance with the immediate supervisor.
 
-*For any TA absences you must arrange a trained replacement and work with your course Professor of record to help arrange a request for pay from the Department of the class you teach.
+__For any TA absences you must arrange a trained replacement and work with your course Professor of record to help arrange a request for pay from the Department of the class you teach.__
 
