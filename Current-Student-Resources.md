@@ -5,6 +5,7 @@
 - [**Comprehensive Exam**](#Comprehensive_Exam)
 - [**Grad School Forms**](#Grad_Forms)
 - [**Funding Opportunities**](#Funding_Opportunities)
+- [**Assistantship Requirements and Benfits**](#Assistantship_Requirements)
 
 <a name="Milestones"></a> **Milestones and Timelines Expectations**    
 - Current [BES requirements](https://web.uri.edu/cels-gradprograms/bes/requirements/)
@@ -137,5 +138,6 @@ You will not be able to start the ABD process until the above forms are complete
 [ICRS Student Chapter Scholarships Page](https://www.coralreefstudents.org/scholarships)
 
 
-
-
+<a name="Assistantship_Requirements"></a> **Assistantship Requirements and Benefits**    
+[Teaching Assistantship Contract](https://web.uri.edu/graduate-school/files/GTA-Appointment-Letter-2021-2022.pdf)
+[All Graduate Assistantships](https://web.uri.edu/graduate-school/files/21-22-Assistantship-Memo-.pdf)
