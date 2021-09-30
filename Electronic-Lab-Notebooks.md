@@ -25,6 +25,7 @@ You write a markdown file in a text editor application. Here are some options:
 - [BBEdit](https://www.barebones.com/support/bbedit/updates.html)
 - [Visual Studio Code](https://code.visualstudio.com/)
 - [Notepad++](https://notepad-plus-plus.org/)
+- [MacDown](https://macdown.uranusjr.com/)  
 
 **Links to All the Putnam Lab Notebooks**
 
