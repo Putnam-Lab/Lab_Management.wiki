@@ -76,6 +76,14 @@ The oral portion of the comprehensive examination will take place within 2 weeks
 
 The exam will focus on the student's answers for the written exam and areas that the committee has identified to the student they should focus on. The scope of the exam is not, however, limited to that material. The committee will be looking to fill in any perceived gaps in the written work, and to more generally assess the student's knowledge with the literature and critical thinking around the literature and empirical material.
 
+##### Good things to know for exams
+Taxonomy of study species  
+Drawing where your study species falls in a tree relative to Metazoans  
+Reproductive mode of study species  
+Symbiosis of study species  
+Evolutionary history  
+Anatomical structure and function
+
 ##### Student Comments on the Comprehensive Exam:
 _"About 2 months prior to your expected comprehensive exam date, meet with your committee members to discuss their written comprehensive exam format and study materials. Each professor can have different formats (open/closed book) with different time limits. You will need an additional outside committee member to serve as your chair. They will not give you a written examination, however they will ask you questions based on your dissertation proposal during your oral examination. Once dates and exam styles are confirmed, fill out the "Request to schedule Written and Oral Comprehensive Exam" form. Do this at least 2 weeks before the exam. Once the written examinations are done, have Dr. Putnam initiate the "Results of Written Comprehensive Exam" form. If you passed, proceed to the oral part of the exam ~2 weeks after. Once the oral examinations are done, the graduate school will send out the "Results of Oral comprehensive exam" form."_
 
