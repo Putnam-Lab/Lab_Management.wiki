@@ -81,7 +81,7 @@ Taxonomy of study species
 Drawing where your study species falls in a tree relative to Metazoans  
 Reproductive mode of study species  
 Symbiosis of study species  
-Evolutionary history  
+Evolutionary history and geologic history  
 Anatomical structure and function
 
 ##### Student Comments on the Comprehensive Exam:
