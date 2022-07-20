@@ -66,11 +66,13 @@ Follow these instructions for [URI HPC access](https://github.com/Putnam-Lab/Lab
 - Email Dr. Putnam with your ID number and request access to 180, 190, and Loading Dock. 
 - Dr. Putnam will work with you on a mentoring plan.
 
+### URI ITS ONBOARDING
+
 ### URI WIFI
 Getting connected to the [URI WiFi](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/) can be a process. You want to be connected to the URI Secure network [see here](https://its.uri.edu/services/945d4e6e7d852620ace30b46149fb652f96ec3e2d1/). Additionally you can go to the IT office in the library LL19, which is on the bottom floor. They can connect your phone and your computer. 
 
-### URI Listservs
-Signing up for listservs. Use [this link](https://listserv.uri.edu/scripts/wa-URIEDU.exe?INDEX&INDEX). Using your URI email address, register a password. Navigate to “LISTSERV Archives” on the left menu. Search by list name or title. If you are a grad student you should sign up for CELSBES and GRADSCHL. Click on the title of the list you would like to subscribe to. Click on the box on the top left with the three lines running through the center. Click “Subscribe or Unsubscribe”. Enter your name and hit subscribe. You will be sent a confirmation email. Click the link in the email to confirm your subscription.
+### URI Google Groups 
+Under Construction following shift from ListServ to Google Groups
 
 ### CBLS Molecular and Organismal Lab
 The building manager for CBLS is Nasir Hamidzada (nhamidzada@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
