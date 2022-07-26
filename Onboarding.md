@@ -60,6 +60,24 @@ Follow these instructions for [URI HPC access](https://github.com/Putnam-Lab/Lab
 - Postdoc offices are on the fourth floor. Send Dr. Putnam a request for a desk space.
 #### Building and Lab access
 - Obtain your ID card from URI. Email Dr. Putnam with your ID number and request access to 180, 190, Loading Dock, and your office number.
+#### Funding  
+- The funding resources listed below include common funding opportunities for postdoctoral researchers. This list is not exhaustive - search for additional funding opportunities specific to your research (e.g., discipline-specific funding opportunities, international travel awards). 
+- [National Science Foundation Postdoctoral Research Fellowship in Biology](https://beta.nsf.gov/funding/opportunities/postdoctoral-research-fellowships-biology-prfb)
+- [National Science Foundation Ocean Sciences Postdoctoral Research Fellowship](https://beta.nsf.gov/funding/opportunities/ocean-sciences-postdoctoral-research-fellowships-oce-prf-0)
+- [Life Sciences Research Foundation](https://lsrf.org/)
+- [L'Oreal USA Women Fellowship in Science](https://lorealfwis.aaas.org/login/indexA.cfm)
+- [Graduate Women in Science Fellowship](https://www.gwis.org/page/fellowship_program) 
+- [National Oceanic and Atmospheric Administration Climate and Global Change Fellowship](https://cpaess.ucar.edu/cgc) 
+- [Simons Postdoctoral Fellowship in Marine Microbial Biology](https://www.simonsfoundation.org/grant/simons-postdoctoral-fellowships-in-marine-microbial-ecology/#:~:text=The%20Simons%20Foundation%20invites%20applications,ocean%20processes%2C%20and%20vice%20versa.)
+- [Smith Conservation Research Fellowship](https://conbio.org/mini-sites/smith-fellows/)
+- [Community list of independent postdoctoral fellowship opportunities in a Google collaborative list](https://docs.google.com/spreadsheets/u/1/d/1J2M_tQgoqV4ivpfEClh9qs9f2KQN2O1G3Jpda2aoHfQ/htmlview) 
+- [Community list of ecology, evolution, and quantitative postdoctoral fellowship opportunities in a Google collaborative list](https://docs.google.com/spreadsheets/d/1cHkWrbvNrRdhJL9Z8ucgBZ2HSts2GPA_yozbQPl_x_8/edit#gid=0) 
+- [EcoEvo Jobs opportunity list](https://docs.google.com/spreadsheets/d/1cqTuSeLtH-Zw7X9ZtnhQxzw3r19Rya9nzdqRW9apTmY/edit) 
+
+#### Professional Development 
+- Postdoctoral researchers are encouraged to expand professional development and professional skills. 
+- [Faculty Diversity](https://www.facultydiversity.org/)
+- [Postdoc Academy](https://www.postdocacademy.org/)
 
 ### For Undergraduate Researchers
 - Complete required Lab Safety Trainings [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
