@@ -137,9 +137,11 @@ You will not be able to start the ABD process until the above forms are complete
 
 #### URI Funding Opportunities
 
-[External Fellowship and Grant list from URI Grad School](https://web.uri.edu/graduate-school/external-fellowships/)
-[WDHOF](https://www.wdhof.org/scholarships/sponsorship)
+[External Fellowship and Grant list from URI Grad School](https://web.uri.edu/graduate-school/external-fellowships/)  
+[WDHOF](https://www.wdhof.org/scholarships/sponsorship)  
 [Zale Perry](https://www.auas-nogi.org/applications)
+[Enhancement of Graduate Research Awards](https://web.uri.edu/graduate-school/funding/egra/)  
+University of Rhode Island $1000 - $1500 Applications due fall 2022  
 
 #### Other Funding Opportunities
 
