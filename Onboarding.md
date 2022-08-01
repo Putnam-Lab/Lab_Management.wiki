@@ -73,6 +73,7 @@ Follow these instructions for [URI HPC access](https://github.com/Putnam-Lab/Lab
 - [Community list of independent postdoctoral fellowship opportunities in a Google collaborative list](https://docs.google.com/spreadsheets/u/1/d/1J2M_tQgoqV4ivpfEClh9qs9f2KQN2O1G3Jpda2aoHfQ/htmlview) 
 - [Community list of ecology, evolution, and quantitative postdoctoral fellowship opportunities in a Google collaborative list](https://docs.google.com/spreadsheets/d/1cHkWrbvNrRdhJL9Z8ucgBZ2HSts2GPA_yozbQPl_x_8/edit#gid=0) 
 - [EcoEvo Jobs opportunity list](https://docs.google.com/spreadsheets/d/1cqTuSeLtH-Zw7X9ZtnhQxzw3r19Rya9nzdqRW9apTmY/edit) 
+- [US Fulbright Program](https://us.fulbrightonline.org/) 
 
 #### Professional Development 
 - Postdoctoral researchers are encouraged to expand professional development and professional skills. 
