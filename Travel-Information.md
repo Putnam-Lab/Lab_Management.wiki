@@ -20,7 +20,7 @@ Information needed to complete a TA includes:
 
 ### While Traveling
 
-Keep ALL receipts! Request receipts when not given them. As a general rule do not charge food/beverages to the hotel.
+Keep ALL receipts! Request receipts when not given them. **DO NOT** charge food/beverages to the hotel. Food/beverages need to be on a separate invoice.
 
 "Travelers are required to submit paper expense reports with original receipts attached in addition to submitting the electronic form with receipts attached online. The report should be forwarded to the URI Travel Office, 103 Carlotti Administration Building."
 
