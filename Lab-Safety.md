@@ -24,6 +24,7 @@ Your **safety in our lab is our top priority**, and you have the right to know t
 <a name="URI_Initial_Lab_Safety"></a> **URI Initial Lab Safety**  
 - Register here for [Initial URI Lab Safety Online training](https://web.uri.edu/ehs/training_registration_form/). Select _"Initial: Lab Safety and Hazardous Waste Management"_ from the dropdown.
 - Every 12 months you need to complete _"Refresher: Prudent Practices in Lab and Hazardous Waste Management"_ and can register on the same site.
+- These trainings will become available on BrightSpace after you Register and URI OHS adds them for you.
 
 <a name="CITI_Trainings"></a> **CITI Trainings**    
 
