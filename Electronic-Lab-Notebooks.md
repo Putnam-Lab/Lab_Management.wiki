@@ -43,3 +43,4 @@ You write a markdown file in a text editor application. Here are some options:
 [Jill Ashey](https://jillashey.github.io/JillAshey_Putnam_Lab_Notebook/)  
 [Danielle Becker](https://daniellembecker.github.io/DanielleBecker_Lab_Notebook/)  
 [Lauren Zane]()
+[Zoe Dellaert] (https://zdellaert.github.io/ZD_Putnam_Lab_Notebook/)
