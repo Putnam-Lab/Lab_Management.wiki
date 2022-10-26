@@ -31,3 +31,4 @@ You will have to fill out the Expense report (ER) form. Photocopy/scan all recei
 "In order to be reimbursed for travel expenses, the traveler must scan all itemized receipts, attach them to an Expense Report (ER) in the online travel module and submit the ER for approval.  A printed copy of the ER along with all original receipts must then be submitted to the URI Travel Office, 103 Carlotti Administration Building.  We highly recommend travelers set up their bank accounts in the module to receive direct deposits for travel-related reimbursements."
 
 ### If Travel was cancelled or did not take place
+You will have to sign into people soft financials, select employee self-service -> Travel and Expenses -> Travel Authorizations -> Delete
