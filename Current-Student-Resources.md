@@ -186,22 +186,24 @@ on a topic of their choice and make a short (~12 min) presentation to the class 
 
 - BES 510: Research Grant Management (Dr. Carol Thornber), 1 credit
   - Course description (from email pdf): In this course, we will introduce strategies for identifying, applying to, and managing funded research grants.
-
-We will demystify questions such as:
-
-• Why is a grant called an ‘Award’?
-• How do I build a budget?
-• Why do grant requirements vary from one agency to
+  -We will demystify questions such as:
+   • Why is a grant called an ‘Award’?
+   • How do I build a budget?
+   • Why do grant requirements vary from one agency to
 another?
-• What do I need to know/do when I receive a grant?
-• How do you create a proper biosketches data
+   • What do I need to know/do when I receive a grant?
+   • How do you create a proper biosketches data
 management plans, and postdoctoral mentoring plans?
-• What is current/pending funding?
-*and many others*
+   • What is current/pending funding?
+   *and many others*
 
 - OCG 694: Advanced seminar in Ecological Genomics, (Dr. Tatiana Rynearson), 1 credit
   - Course description (from the syllabus): Having trouble keeping up with the 'omics literature? Would you like to discuss new 'omics
 methods and platforms? This course is for you! This seminar will review and discuss recent literature detailing advances in Ecological 'Omics. We'll read literature focused on new and developing 'omics protocols and platforms and discuss how they can be or are being used for understanding ecologically relevant non-model organisms both in the field and in controlled laboratory experiments. A broad range of marine taxa will be incorporated into discussion, including both prokaryotic and eukaryotic organisms.
+
+- CMB BPS 450/550: Practical Tools for Molecular Sequence Analysis, (Dr. Bethany Jenkins, Dr. Ying Zhang), 3 credits
+  - Course description (from syllabus): Do you analyze molecular and genomic sequences as part of your research? Are you interested in learning how this is done? This hands-on course covers the current high-throughput sequence data being generated in the molecular life sciences. We focus on the latest DNA sequencing technologies and pipelines to analyze and interpret these data. Focusing on practical utility, in this course you will learn how to create your own sequence databases, become familiar with comparative genomic tools and learn how to conduct analysis of genomic data and community sequence data. You will be introduced to procedures of sequence alignment and comparison (e.g. multiple sequence alignments, phylogenetic analysis) and obtain hands-on familiarity with command-line computing environments for modern sequence analysis. The goal of this course is to build a solid understanding in and facilitate the use of new resources central to modern biology. 
+
 
 ### <a name="Assistantship_Requirements"></a> **Assistantship Requirements and Benefits**    
 [Graduate Teaching Assistantship Contract](https://web.uri.edu/graduate-school/files/GTA-Appointment-Letter-2021-2022.pdf)  
