@@ -158,9 +158,50 @@ Total course credit required = 18 credits
      - Course description (from the syllabus): This course is an introductory course for graduate students exploring the field of science and technology studies (STS).  Science and technology studies is a well-established, interdisciplinary field within the social sciences that utilizes methods from anthropology, philosophy, sociology,  history, rhetoric, and critical theory to examine science as a cultural practice imbued with politics, social context, and meaning.  In order to present recent trends in feminist, antiracist, and anticolonial STS, this course will utilize material that directly addresses issues of race, class, gender, colonialism, and other forms of social difference as complicit in our understanding of  science. Through readings and media we will discuss the intersectional politics of being and  knowing, colonialism, capitalism, nationalism and the shifting social distinctions made between  people, more than human beings, and living systems. The goal of the course is to open up the professional and social lives of scientists, including the research lives of the students in the class, to scrutiny in order to build an understanding of the varied ways in which scientist’s nature making practices and ideas about nature and human nature unevenly shape our contemporary world— its places, spaces, life forms, and forms of life.
 
 - OCG533: Graduate Writing in Marine Env Sci (Dr. Colleen Mouw), 3 credits 
-- BIO 594: Genomic techniques for evolution (Dr. Jon Puritz), 3 credits. *this likely has a new name..*   
+  - Course description (from syllabus): “As a scientist, you are a professional writer.” – Joshua Schimel
+Effective communication is an essential skill of a successful scientist along with the ability to
+review colleagues' work critically, but constructively. This course will provide practice and
+advanced strategies in preparing, critiquing, and evaluating written communication. Lecture and
+discussion will cover cultural cognition, knowing your audience, strategies for meeting writing
+goals, scientific manuscript and proposal structure, responsible conduct in research, reviewing,
+critiquing, and interpreting feedback. Students will prepare either a scientific manuscript or
+research proposal and critique others' efforts
+
+- BIO 594: Genomic techniques for evolution (Dr. Jon Puritz), 3 credits. *this likely has a new name..*
+   
 - OCG 594: Microbial Interactions (Dr. Roxanne Beinart), 3 credits
+  - Course description (from syllabus): Course description 
+Microbial interactions, either with each other or with multicellular organisms, are ubiquitous and 
+have profound effects the ecosystems they inhabit. Eukaryotic organisms evolved from symbiotic 
+interactions between microbes, and, today, interactions between microbes or with multi-cellular 
+organisms are found in every major marine biome. These interactions play critical roles in 
+ecosystem function and the evolution of new species. This course introduces a variety of microbial 
+interactions, such as syntrophy, parasitism, quorum sensing and cell-cell signaling, and 
+antagonism and will explore each from both an ecological and evolutionary perspective, covering 
+core concepts like the Black Queen Hypothesis. Additionally, the course will cover modern 
+methods used to understand microbial interactions, such as network analysis, NanoSIMS, and 
+modeling. Each week will consist of both short lectures and/or discussion of book chapters and/or 
+primary literature. For their final project, students will be asked to write a 2-page research proposal 
+on a topic of their choice and make a short (~12 min) presentation to the class about it.
+
 - BES 510: Research Grant Management (Dr. Carol Thornber), 1 credit
+  - Course description (from email pdf): In this course, we will introduce strategies for identifying, applying to, and managing funded research grants.
+
+We will demystify questions such as:
+
+• Why is a grant called an ‘Award’?
+• How do I build a budget?
+• Why do grant requirements vary from one agency to
+another?
+• What do I need to know/do when I receive a grant?
+• How do you create a proper biosketches data
+management plans, and postdoctoral mentoring plans?
+• What is current/pending funding?
+*and many others*
+
+- OCG 694: Advanced seminar in Ecological Genomics, (Dr. Tatiana Rynearson), 1 credit
+  - Course description (from the syllabus): Having trouble keeping up with the 'omics literature? Would you like to discuss new 'omics
+methods and platforms? This course is for you! This seminar will review and discuss recent literature detailing advances in Ecological 'Omics. We'll read literature focused on new and developing 'omics protocols and platforms and discuss how they can be or are being used for understanding ecologically relevant non-model organisms both in the field and in controlled laboratory experiments. A broad range of marine taxa will be incorporated into discussion, including both prokaryotic and eukaryotic organisms.
 
 ### <a name="Assistantship_Requirements"></a> **Assistantship Requirements and Benefits**    
 [Graduate Teaching Assistantship Contract](https://web.uri.edu/graduate-school/files/GTA-Appointment-Letter-2021-2022.pdf)  
