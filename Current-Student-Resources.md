@@ -167,7 +167,8 @@ goals, scientific manuscript and proposal structure, responsible conduct in rese
 critiquing, and interpreting feedback. Students will prepare either a scientific manuscript or
 research proposal and critique others' efforts
 
-- BIO 594: Genomic techniques for evolution (Dr. Jon Puritz), 3 credits. *this likely has a new name..*
+- BIO 594: Conservation and Population Genomics: theory and practice (Dr. Jon Puritz), 3 credits.
+  - Course description (from syllabus): The advent of next-generation sequencing (NGS) has rapidly transcended population genetics to population genomics. Sequencer outputs have expanded from kilobases to gigabases while becoming over 30,000 times less expensive. This allows population levels studies to use thousands of genetic markers across the entire genome, and to survey both neutral and adaptive loci. However, to properly harness these new datasets and technology, researchers must have a firm grasp on population genetics theory. In this class, we will cover the basics of Population Genetic Theory using chapters and problem sets. While working on problem sets, we will develop core principles of open, reproducible genomic analysis utilizing RMarkdown and GitHub. The second half of class will focus on learning the application of restriction-site associated sequencing (RADseq) data to analyze populations. Topics will be focused on experimental design, technical limitations, and analytical objectives. Computer-based “laboratory sessions” will immediately follow the lecture and cover bioinformatics and population genomic analyses using real and simulated data sets. Students are encouraged to bring their own data sets to the class, and the final curriculum will be tailored to class interests.
    
 - OCG 594: Microbial Interactions (Dr. Roxanne Beinart), 3 credits
   - Course description (from syllabus): Course description 
