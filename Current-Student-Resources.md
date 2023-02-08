@@ -5,6 +5,7 @@
 - [**Comprehensive Exam**](#Comprehensive_Exam)
 - [**Grad School Forms**](#Grad_Forms)
 - [**Funding Opportunities**](#Funding_Opportunities)
+- [**Required Courses (EMB)**](#Required_Courses)
 - [**Recommended Courses**](#Recommended_Courses)
 - [**Assistantship Requirements and Benfits**](#Assistantship_Requirements)
 
@@ -140,6 +141,16 @@ You will not be able to start the ABD process until the above forms are complete
 
 [External Fellowship and Grant list from URI Grad School](https://web.uri.edu/graduate-school/external-fellowships/)  
 [PPP Lab Generated Grant List](https://docs.google.com/document/d/1NMpIFIR7Fd4-OYfNZHyUtUrAAJGdigs4in0uI3HQMD4/edit)
+
+### <a name="Required_Courses"></a> **Required Courses (EMB)** 
+
+- BIO 500/BES 500: Advanced Science Ethics, 1 credit
+- BIO 501/BES 501: Advanced Scientific Communication, 1 credit
+- BIO/GEO 572: Advanced Evolutionary Biology, 3 credits
+- BES 581/582: Biological Sciences Colloquium, 1 credit (required to take twice)
+- BES 600: Graduate Seminar, 1 credit (required to take twice)
+
+Total course credit required = 18 credits
 
 ### <a name="Recommended_Courses"></a> **Recommended Courses** 
 
