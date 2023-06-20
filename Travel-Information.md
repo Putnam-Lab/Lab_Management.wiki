@@ -47,15 +47,51 @@ Information needed to complete a TA includes:
 ** at anytime you need to save what you have done, click the "Save for Later" option above the entry form **
 
 5. Select the reason for your trip from the "Business Purpose" drop down menu (ex: Research)
-6. Write in the "Description" the general reason for your trip (ex: Conducting research)
+6. Write in the "Description" the general reason for your trip (ex: field research)
 7. Search the "City" that most or all of your trip will be taking place by selecting the magnifying glass icon next to the search box (ex: Papeet, French Polynesia for Mo'ore'a)
 8. Enter your exact travel dates in the "Date From" and "Date To" boxes (ex: October 12th 2023 to November 12th 2023)
 9. Begin entering each individual expense that you expect to have on your trip under the **Projected Expenses** section 
 
 <img width="975" alt="Screen Shot 2023-06-20 at 2 58 00 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/d676df90-0003-4d18-be17-9d56b4881bf3">
 
-10. First, enter the date you assume your flight, transportation, accomodation, etc. would begin (ex: October 12th 2023)
-11. Next, make a selction under the expense type drop-down menu (ex: foreign travel: arifare), these options are specified for international vs. domestic travel so pay close attention to your selections here
+10. First, enter the "Date" you assume your flight, transportation, accomodation, etc. would begin (ex: October 12th 2023)
+11. Next, make a selction under the "Expense Type" drop-down menu (ex: foreign travel: airfare), foreign is anything overseas (flights, hotel, ferry) and domestic is anything in US for transport (train, taxi, etc)
+
+**it is helpful to slightly overestimate if you can, so that actual expenses are not more than estimated**
+
+12. In the "Description" section, be as detailed as possible with flight information, accomodation, dates, etc. (ex: Roundtrip flight from BOS to PPT on 10/12/2023 and return flight from PPT to BOS 11/12/2023)
+13. Select the type of payment from the "Payment Type" drop-down menu (discuss this with Hollie beforehand) but usually you will select cash paid-by-employee or employee personal credit card for reimbursement (ex: cash paid by employee).
+14. Enter in the estimated or confirmed amount you will pay for this item in the "Amount" box (ex: $900.00 USD)
+15. For the "Billing Type" you either choose the billable option (used for all grants, most comminly used) or internal option (being paid for by an internal department or granting agency) (ex: billable)
+16. Under "Accounting Details" you will be adding your chartfield string numbers that attach you TAR to a specific funding source/project so take your time here. First, next to "Chartfields" expand the selections by pressing the small column icon to the right which will extend all of the categories you need to fill out, there are 14 total listed. Also, in this section there are drop-down menus that go very slow, so when you enter in a number make sure you are making a selection each time or it may not register.
+
+<img width="848" alt="Screen Shot 2023-06-20 at 3 08 01 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/94081003-d360-4798-a14f-54bc4bf1c45f">
+
+17. An example for Mo'ore'a is: 
+        Account = 5746 (46 is for international)
+	Fund = 500
+	Department = 2014
+	Program = 0000
+	Bud Ref blank
+	PC Bus Unit = URIPS
+	Project = 0007738: URoL-Epigenetics
+	Activity = Research
+
+<img width="913" alt="Screen Shot 2023-06-20 at 3 18 41 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/0acb4b3a-abb8-44d6-b1f4-008aa413c917">
+
+18. Continue adding your expenses for the rest of the trip by pressing the + sign to add new expenses until all are done. Add expenses for the following areas if needed:
+	Baggage
+	Flights
+	Round trip ferry (put under “other”)
+	Taxi: Foreign in Tahiti as well as to and from domestic airports
+	Lodging
+	Per diem: 
+	“RIPerDiem1/2Day”
+	Number of days
+	Daily amount = $25
+
+19. The total will continuously update as you add new expenses
+20. Once finished select "Summary and Submit" at the top right of the page above the "Actions" selection box. Review your expenses and press submit. You will recieve a confirmation email upon submission and Hollie and Colleen Travis will both need to approve the TAR or comment on what is missing before you recieve a final email. 
 
 ### **While Traveling**
 
