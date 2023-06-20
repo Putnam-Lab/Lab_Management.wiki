@@ -24,6 +24,8 @@ Use the URI ITS Security Services' [form](https://security.uri.edu/forms/vpn) to
 
 For access to PeopleSoft Financials, submit the PS Financials Request for Security Access form, and check the T&E user box. For student access, a supervisor and a delegate must be provided on the form. The supervisor should be the student’s professor, and the delegate should be an administrative person from within the department. Email completed forms to financials_e-campus@etal.uri.edu. Once you’ve received approval, log into e-Campus and select the “Change Password” option from the main menu. The user must change their password in e-Campus to create a user ID and password in PeopleSoft Financials that will mirror the e-Campus credentials. Once in PeopleSoft Financials, travelers will use the Travel and Expense Module to add delegates, create a travel authorization (TA), and set up direct deposit to expedite the reimbursement process.
 
+#### **Travel Authorization Form Instructions**
+
 **At least 1 month** before travel you will need to fill out a Travel Authorization form. Confirm with Hollie what will go on it (i.e. all expenses), the cost, and which funding program it will come from. This will need to be submitted and then approved before travel. Enter trip expenses that will be incurred, estimating with the best information available at the time the TA is created. 
 
 Information needed to complete a TA includes:
@@ -32,6 +34,28 @@ Information needed to complete a TA includes:
 - Business purpose/justification of travel
 - Cost estimates for all anticipated expenses (e.g., airfare, lodging, registration)
 - Payment method for each expense (e.g., URI TCard, personal cash/credit card)
+
+##### **Steps for TAR form on URI financials**
+
+1. Connect to URI VPN and login to [URI ecampus Financials](https://ecampus-fs-prd.uri.edu/psp/fsprd/?cmd=login)
+2. Select Employee Self-Service > Travel and Expenses > Travel Authorizations > Create/Modify
+3. To find an existing TAR select "find an existing value" or to create a new TAR select "add a new value"
+4. Enter your student ID into the Empl ID search bar and you will be directed to the create TAR form
+
+<img width="1080" alt="Screen Shot 2023-06-20 at 2 54 46 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/1e45115a-280d-40d8-bf6e-379096c294b7">
+
+** at anytime you need to save what you have done, click the "Save for Later" option above the entry form **
+
+5. Select the reason for your trip from the "Business Purpose" drop down menu (ex: Research)
+6. Write in the "Description" the general reason for your trip (ex: Conducting research)
+7. Search the "City" that most or all of your trip will be taking place by selecting the magnifying glass icon next to the search box (ex: Papeet, French Polynesia for Mo'ore'a)
+8. Enter your exact travel dates in the "Date From" and "Date To" boxes (ex: October 12th 2023 to November 12th 2023)
+9. Begin entering each individual expense that you expect to have on your trip under the **Projected Expenses** section 
+
+<img width="975" alt="Screen Shot 2023-06-20 at 2 58 00 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/d676df90-0003-4d18-be17-9d56b4881bf3">
+
+10. First, enter the date you assume your flight, transportation, accomodation, etc. would begin (ex: October 12th 2023)
+11. Next, make a selction under the expense type drop-down menu (ex: foreign travel: arifare), these options are specified for international vs. domestic travel so pay close attention to your selections here
 
 ### **While Traveling**
 
