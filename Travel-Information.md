@@ -8,7 +8,7 @@
 
 1. Submit a Travel Authorization Report (TAR) form on URI financials before you book flights, accommodations, etc. This form documents all your expected payments and charges you may incur during your trip so it is important to try to be as specific as possible.
 2. Once your TAR is approved, enroll in international travel insurance at [Cultural Insurance Services International](https://web.uri.edu/riskmanagement/international-travel-insurance/).
-3. Once you have returned, you must submit a Travel Expense Report (TER) form. This form confirms the exact amounts you spent and what you need to be reimbursed for. Make sure to submit photocopies of all reciepts and convert to USD if you traveled internationally.
+3. Once you have returned, you must submit a Travel Expense Report (TER) form ASAP (~1-2 days after returning). This form confirms the exact amounts you spent and what you need to be reimbursed for. Make sure to submit photocopies of all reciepts and convert to USD if you traveled internationally.
 
 ### **Before Travel**
 
@@ -63,7 +63,7 @@ Information needed to complete a TA includes:
 13. Select the type of payment from the "Payment Type" drop-down menu (discuss this with Hollie beforehand) but usually you will select cash paid-by-employee or employee personal credit card for reimbursement (ex: cash paid by employee).
 14. Enter in the estimated or confirmed amount you will pay for this item in the "Amount" box (ex: $900.00 USD)
 15. For the "Billing Type" you either choose the billable option (used for all grants, most comminly used) or internal option (being paid for by an internal department or granting agency) (ex: billable)
-16. Under "Accounting Details" you will be adding your chartfield string numbers that attach you TAR to a specific funding source/project so take your time here. First, next to "Chartfields" expand the selections by pressing the small column icon to the right which will extend all of the categories you need to fill out, there are 14 total listed. Also, in this section there are drop-down menus that go very slow, so when you enter in a number make sure you are making a selection each time or it may not register.
+16. Under "Accounting Details" you will be adding your chartfield string numbers that attach your TAR to a specific funding source/project so take your time here. First, next to "Chartfields" expand the selections by pressing the small column icon to the right which will extend all of the categories you need to fill out, there are 14 total listed. Also, in this section there are drop-down menus that go very slow, so when you enter in a number make sure you are making a selection each time or it may not register.
 
 <img width="848" alt="Screen Shot 2023-06-20 at 3 08 01 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/94081003-d360-4798-a14f-54bc4bf1c45f">
 
@@ -101,9 +101,63 @@ Keep ALL receipts! Request receipts when not given them. **DO NOT** charge food/
 
 ### **Once Returned**
 
-You will have to fill out the Travel Expense Report (TER) form. Photocopy/scan all receipts and attach them to the ER under the associated item and this will be submitted via the online form. Additionally you need to hand in all hard copies of the receipts to Denise Brown or Marianne Prior (4th floor administrative offices: drbrown@uri.edu and mariannep@uri.edu)
+You will have to fill out the Travel Expense Report (TER) form. Photocopy/scan all receipts and attach them to the TER under the associated item and this will be submitted via the online form. Contact Colleen Travis (ctravis@uri.edu) for any questions.
 
-"In order to be reimbursed for travel expenses, the traveler must scan all itemized receipts, attach them to an Expense Report (ER) in the online travel module and submit the ER for approval.  A printed copy of the ER along with all original receipts must then be submitted to the URI Travel Office, 103 Carlotti Administration Building.  We highly recommend travelers set up their bank accounts in the module to receive direct deposits for travel-related reimbursements."
+"In order to be reimbursed for travel expenses, the traveler must scan all itemized receipts, attach them to an TER in the online travel module and submit the ER for approval. We highly recommend travelers set up their bank accounts in the module to receive direct deposits for travel-related reimbursements."
+
+##### **Steps for TER form on URI financials**
+
+1. Connect to URI VPN and login to [URI ecampus Financials](https://ecampus-fs-prd.uri.edu/psp/fsprd/?cmd=login)
+2. Select Employee Self-Service > Travel and Expenses > Expense Reports > Create/Modify
+3. To find an existing TER select "find an existing value" or to create a new TER select "add a new value"
+4. Enter your student ID into the Empl ID search bar and you will be directed to the create TER form
+
+<img width="683" alt="Screen Shot 2023-06-20 at 3 24 09 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/b39d0351-0623-43fd-a8ff-d2562dcefff1">
+
+** at anytime you need to save what you have done, click the "Save for Later" option above the entry form **
+
+5. Select the reason for your trip from the "Business Purpose" drop down menu (ex: Research)
+6. Search the "City" that most or all of your trip will be taking place by selecting the magnifying glass icon next to the search box (ex: Papeet, French Polynesia for Mo'ore'a)
+7. Enter your exact travel dates associated with your TAR in the "Travel Expenses Date to From" (ex: 10/12/2023 to 11/12/2023)
+8. Select an option from the "Travel Expenses For" drop-down menu, usually it will always be the STUDENT selection
+
+<img width="672" alt="Screen Shot 2023-06-20 at 3 27 41 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/0b22b2d1-867b-4c6b-89be-b3ca5886e3c7">
+
+9. First, enter the "Date" your flight, transportation, accomodation, etc. began (ex: October 12th 2023)
+10. Next, make a selction under the "Expense Type" drop-down menu (ex: foreign travel: airfare), foreign is anything overseas (flights, hotel, ferry) and domestic is anything in US for transport (train, taxi, etc). Now is the time to enter the exact amounts you spent that will be verified with receipts
+11. In the "Description" section, be as detailed as possible with flight information, accomodation, dates, etc. (ex: Roundtrip flight from BOS to PPT on 10/12/2023 and return flight from PPT to BOS 11/12/2023)
+12. Enter in the confirmed amount you paid for this item in the "Amount" box (ex: $900.00 USD), enter in the exchange rate if international
+13. For the "Billing Type" you either choose the billable option (used for all grants, most comminly used) or internal option (being paid for by an internal department or granting agency) (ex: billable)
+14. Under "Accounting Details" you will be adding your chartfield string numbers that attach your TER to a specific funding source/project so take your time here. First, next to "Chartfields" expand the selections by pressing the small column icon to the right which will extend all of the categories you need to fill out, there are 14 total listed. Also, in this section there are drop-down menus that go very slow, so when you enter in a number make sure you are making a selection each time or it may not register.
+
+<img width="941" alt="Screen Shot 2023-06-20 at 3 32 35 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/fdefd17e-dadc-403b-a01d-d25754fd52a8">
+
+15. An example for Mo'ore'a is: 
+        Account = 5746 (46 is for international)
+	Fund = 500
+	Department = 2014
+	Program = 0000
+	Bud Ref blank
+	PC Bus Unit = URIPS
+	Project = 0007738: URoL-Epigenetics
+	Activity = Research
+
+16. Continue adding your expenses for the rest of the trip by pressing the + sign to add new expenses until all are done. Add expenses for the following areas if needed:
+	Baggage
+	Flights
+	Round trip ferry (put under “other”)
+	Taxi: Foreign in Tahiti as well as to and from domestic airports
+	Lodging
+	Per diem: 
+	“RIPerDiem1/2Day”
+	Number of days
+	Daily amount = $25
+
+17. The total will continuously update as you add new expenses
+18. **You must now provide all receipts along with your expense report" Select the "Attachments" link in the middle of the page and individually upload JPG, PNG, or scanned photos of your receipts for airfare, transportation, accomodation, rental cars, etc. along with a description for each photo
+19. Once finished select "Summary and Submit" at the top right of the page above the "Actions" selection box. Review your expenses and press submit. You can also add any notes you would like Hollie or the departent to see. You will recieve a confirmation email upon submission and Hollie and Colleen Travis will both need to approve the TAR or comment on what is missing before you recieve a final email.
+20. After confirmation, it takes about 3-4 weeks to process your reimbursement. 
+
 
 ### If Travel was cancelled or did not take place
 You will have to sign into people soft financials, select employee self-service -> Travel and Expenses -> Travel Authorizations -> Delete
