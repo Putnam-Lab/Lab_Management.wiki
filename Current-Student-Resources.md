@@ -40,7 +40,7 @@ master's or doctoral research will be included in the proposal."_
 - Contains preliminary data 
 
 #### Format
-- Information for and Format of [Proposal](https://web.uri.edu/graduate-school/files/ThesisDissertationProcessRevised_04_30_2018.pdf)  
+- Information for and Format of [Proposal](https://web.uri.edu/graduate-school/wp-content/uploads/sites/843/ThesisDissertationProcessRevised_August2023.pdf)  
 - Dr. Putnam also requires a completed [Budget Form](https://web.uri.edu/research-admin/files/Budget-Template-3-Years-Without-Match-REV12-16-2020.xlsx)  
 
 ### <a name="Committee"></a> **Committee** 
