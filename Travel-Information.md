@@ -24,6 +24,9 @@ Use the URI ITS Security Services' [form](https://security.uri.edu/forms/vpn) to
 
 For access to PeopleSoft Financials, submit the PS Financials Request for Security Access form, and check the T&E user box. For student access, a supervisor and a delegate must be provided on the form. The supervisor should be the student’s professor, and the delegate should be an administrative person from within the department. Email completed forms to financials_e-campus@etal.uri.edu. Once you’ve received approval, log into e-Campus and select the “Change Password” option from the main menu. The user must change their password in e-Campus to create a user ID and password in PeopleSoft Financials that will mirror the e-Campus credentials. Once in PeopleSoft Financials, travelers will use the Travel and Expense Module to add delegates, create a travel authorization (TA), and set up direct deposit to expedite the reimbursement process.
 
+#### **Adding, editing, or updating delegates for reports**
+
+
 #### **Travel Authorization Form Instructions**
 
 **At least 1 month** before travel you will need to fill out a Travel Authorization form. Confirm with Hollie what will go on it (i.e. all expenses), the cost, and which funding program it will come from. This will need to be submitted and then approved before travel. Enter trip expenses that will be incurred, estimating with the best information available at the time the TA is created. 
