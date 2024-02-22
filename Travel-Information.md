@@ -26,6 +26,12 @@ For access to PeopleSoft Financials, submit the PS Financials Request for Securi
 
 #### **Adding, editing, or updating delegates for reports**
 
+In the case that there are changes in staffing in the fiscal department, please use the instructions below to update the delegates assigned to approving or looking over your Travel Authorization and Expense Reports in e-campus financials.
+
+<img width="703" alt="Screen Shot 2024-02-22 at 8 59 13 AM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/88397a8a-01e6-4797-8253-a372829cc818">
+
+<img width="704" alt="Screen Shot 2024-02-22 at 8 59 19 AM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/e494199c-8fe3-4486-8c79-247098fe12d2">
+
 
 #### **Travel Authorization Form Instructions**
 
