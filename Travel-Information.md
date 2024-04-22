@@ -8,7 +8,8 @@
 
 1. Submit a Travel Authorization Report (TAR) form on URI financials before you book flights, accommodations, etc. This form documents all your expected payments and charges you may incur during your trip so it is important to try to be as specific as possible.
 2. Once your TAR is approved, enroll in international travel insurance at [Cultural Insurance Services International](https://web.uri.edu/riskmanagement/international-travel-insurance/).
-3. Once you have returned, you must submit a Travel Expense Report (TER) form ASAP (~1-2 days after returning). This form confirms the exact amounts you spent and what you need to be reimbursed for. Make sure to submit photocopies of all reciepts and convert to USD if you traveled internationally.
+3. File your plans on the [Putnam Lab Travel Form](https://forms.gle/1zKenjtH2AoqsBq57) 
+4. Once you have returned, you must submit a Travel Expense Report (TER) form ASAP (~1-2 days after returning). This form confirms the exact amounts you spent and what you need to be reimbursed for. Make sure to submit photocopies of all reciepts and convert to USD if you traveled internationally.
 
 ### **Before Travel**
 
@@ -55,6 +56,9 @@ Information needed to complete a TA includes:
 
 ** at anytime you need to save what you have done, click the "Save for Later" option above the entry form **
 
+Please name your travel file in the following format.
+YYYYMMDD_NAME_DESTINATION where YYMMDD is the date of departure
+
 5. Select the reason for your trip from the "Business Purpose" drop down menu (ex: Research)
 6. Write in the "Description" the general reason for your trip (ex: field research)
 7. Search the "City" that most or all of your trip will be taking place by selecting the magnifying glass icon next to the search box (ex: Papeet, French Polynesia for Mo'ore'a)
@@ -63,7 +67,7 @@ Information needed to complete a TA includes:
 
 <img width="975" alt="Screen Shot 2023-06-20 at 2 58 00 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/d676df90-0003-4d18-be17-9d56b4881bf3">
 
-10. First, enter the "Date" you assume your flight, transportation, accomodation, etc. would begin (ex: October 12th 2023)
+10. First, enter the "Date" your Trip begins e.g.,flight, transportation, accommodation, etc. would begin (ex: October 12th 2023)
 11. Next, make a selction under the "Expense Type" drop-down menu (ex: foreign travel: airfare), foreign is anything overseas (flights, hotel, ferry) and domestic is anything in US for transport (train, taxi, etc)
 
 **it is helpful to slightly overestimate if you can, so that actual expenses are not more than estimated**
@@ -76,14 +80,14 @@ Information needed to complete a TA includes:
 
 <img width="848" alt="Screen Shot 2023-06-20 at 3 08 01 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/94081003-d360-4798-a14f-54bc4bf1c45f">
 
-17. An example for Mo'ore'a is: 
+17. An example for Mo'orea is: 
         Account = 5746 (46 is for international)
 	Fund = 500
 	Department = 2014
 	Program = 0000
 	Bud Ref blank
 	PC Bus Unit = URIPS
-	Project = 0007738: URoL-Epigenetics
+	Project = 000XXXX
 	Activity = Research
 
 <img width="913" alt="Screen Shot 2023-06-20 at 3 18 41 PM" src="https://github.com/Putnam-Lab/Lab_Management/assets/40968353/0acb4b3a-abb8-44d6-b1f4-008aa413c917">
@@ -102,19 +106,27 @@ Information needed to complete a TA includes:
 19. The total will continuously update as you add new expenses
 20. Once finished select "Summary and Submit" at the top right of the page above the "Actions" selection box. Review your expenses and press submit. You will recieve a confirmation email upon submission and Hollie and Colleen Travis will both need to approve the TAR or comment on what is missing before you recieve a final email. 
 
+### File [Putnam Lab Travel Form](https://forms.gle/1zKenjtH2AoqsBq57)
+
+### Start your TER as soon as any expenses have occurred
+
+### Start a folder on [Putnam Lab Travel google drive](https://drive.google.com/drive/u/0/folders/1t3r5NxVdKTj97EcKoAqin3_U3vrLExlu) that contains all of your expenses in a google sheet and images of all of your receipts.
+
 ### **While Traveling**
 
 Keep ALL receipts! Request receipts when not given them. **DO NOT** charge food/beverages to the hotel. Food/beverages need to be on a separate invoice.
 
-"Travelers are required to submit paper expense reports with original receipts attached in addition to submitting the electronic form with receipts attached online. The report should be forwarded to the URI Travel Office, 103 Carlotti Administration Building."
+"Travelers are required to submit expense reports with original receipts attached in addition to submitting the electronic form with receipts attached online. The report should be forwarded to the URI Travel Office, 103 Carlotti Administration Building."
 
 ### **Once Returned**
 
-You will have to fill out the Travel Expense Report (TER) form. Photocopy/scan all receipts and attach them to the TER under the associated item and this will be submitted via the online form. Contact Colleen Travis (ctravis@uri.edu) for any questions.
+You will have to fill out the Travel Expense Report (TER) form. Use the Images of all receipts and attach them to the TER under the associated item and this will be submitted via the online form. 
 
 "In order to be reimbursed for travel expenses, the traveler must scan all itemized receipts, attach them to an TER in the online travel module and submit the ER for approval. We highly recommend travelers set up their bank accounts in the module to receive direct deposits for travel-related reimbursements."
 
 ##### **Steps for TER form on URI financials**
+
+**START YOUR TER AS SOON AS YOU HAVE INCURRED YOUR FIRST EXPENSE**
 
 1. Connect to URI VPN and login to [URI ecampus Financials](https://ecampus-fs-prd.uri.edu/psp/fsprd/?cmd=login)
 2. Select Employee Self-Service > Travel and Expenses > Expense Reports > Create/Modify
