@@ -127,6 +127,7 @@ You will have to fill out the Travel Expense Report (TER) form. Use the Images o
 ##### **Steps for TER form on URI financials**
 
 **START YOUR TER AS SOON AS YOU HAVE INCURRED YOUR FIRST EXPENSE**
+[Update your TER Here](https://docs.google.com/spreadsheets/d/1YLAGMBSqWLnoPfRyCUjd5YPWBKVFgUCezfSjojw2kRs/edit?usp=sharing) 
 
 1. Connect to URI VPN and login to [URI ecampus Financials](https://ecampus-fs-prd.uri.edu/psp/fsprd/?cmd=login)
 2. Select Employee Self-Service > Travel and Expenses > Expense Reports > Create/Modify
