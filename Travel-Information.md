@@ -179,6 +179,9 @@ You will have to fill out the Travel Expense Report (TER) form. Use the Images o
 18. **You must now provide all receipts along with your expense report" Select the "Attachments" link in the middle of the page and individually upload JPG, PNG, or scanned photos of your receipts for airfare, transportation, accomodation, rental cars, etc. along with a description for each photo**
 19. Once finished select "Summary and Submit" at the top right of the page above the "Actions" selection box. Review your expenses and press submit. You can also add any notes you would like Hollie or the departent to see. You will recieve a confirmation email upon submission and Hollie and Colleen Travis will both need to approve the TAR or comment on what is missing before you recieve a final email.
 20. After confirmation, it takes about 3-4 weeks to process your reimbursement. 
+     - When TER is approved for payment, add date approved to the "Date TER Approved for Payment" on the Putnam Lab Travel Responses Sheet
+     - [Update your TER Here](https://docs.google.com/spreadsheets/d/1YLAGMBSqWLnoPfRyCUjd5YPWBKVFgUCezfSjojw2kRs/edit?usp=sharing) 
+
 
 
 ### If Travel was cancelled or did not take place
