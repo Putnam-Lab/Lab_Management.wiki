@@ -13,7 +13,7 @@
 
 ### **Before Travel**
 
-For travel with/for URI you will have to get access via eCampus to the URI financials login: [access form](https://web.uri.edu/controller/files/PS-Fin-Access-Form-Oct2016-1.pdf). You will be requesting access to the travel and expense module only.   
+For travel with/for URI you will have to get access via eCampus to the URI financials login: [access form](https://web.uri.edu/wp-content/uploads/sites/1376/PS-Financials-Request-for-Access-Form_New-May2022.pdf). You will be requesting access to the travel and expense module only.   
 
 To access the URI financials e-campus website you need to be on the URI VPN. 
 
