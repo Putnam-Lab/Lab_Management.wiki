@@ -19,7 +19,7 @@ To access the URI financials e-campus website you need to be on the URI VPN.
 
 #### **Signing up for VPN access**
 
-Use the URI ITS Security Services' [form](https://security.uri.edu/forms/vpn) to sign up access. After submitting the form, you should recieve an email from ITS Security Services giving you access via your URI universal login. This email will also contain information on signing up for and downloading the software necessary to connect to the network.
+Use the URI ITS Security Services' [guide](https://its.uri.edu/itsec/vpn-enrollment/) to get VPN access. 
 
 #### **Signing up for PeopleSoft Financials**
 
