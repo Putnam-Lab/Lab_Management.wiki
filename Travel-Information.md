@@ -19,7 +19,7 @@ To access the URI financials e-campus website you need to be on the URI VPN.
 
 #### **Signing up for VPN access**
 
-Use the URI ITS Security Services' [guide](https://its.uri.edu/itsec/vpn-enrollment/) to get VPN access. 
+Use the URI ITS Security Services' [guide](https://its.uri.edu/itsec/vpn-enrollment/) to get VPN access. If the Cisco App is not listed among your apps, email the IT service desk and say you need VPN access in order to access Peoplesoft Financials for university sponsored travel (CC Hollie).
 
 #### **Signing up for PeopleSoft Financials**
 
