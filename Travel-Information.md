@@ -186,3 +186,11 @@ You will have to fill out the Travel Expense Report (TER) form. Use the Images o
 
 ### If Travel was cancelled or did not take place
 You will have to sign into people soft financials, select employee self-service -> Travel and Expenses -> Travel Authorizations -> Delete
+
+
+### How to get a PDF copy of your TAR or TER
+1. Connect to URI VPN and login to [URI ecampus Financials](https://ecampus-fs-prd.uri.edu/psp/fsprd/?cmd=login)
+2. Select Employee Self-Service > Employee T&E Center > Travel Authorizations or Expense Reports > View
+3. To find an existing TAR or TER, under "find an existing value", select employ ID and enter your student ID into the search bar and you will be directed to the previously created TAR or TER
+4. Select the authorization ID of the TAR or TER you would like to print as a PDF
+5. Either take a screenshot and convert to a PDF or select File from your computer, select print, and select open as a PDF then save it for future use
