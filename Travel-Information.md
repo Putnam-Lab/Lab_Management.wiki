@@ -6,8 +6,10 @@
 
 ### **Must Do's for Travel**
 
-1. Submit a Travel Authorization Report (TAR) form on URI financials before you book flights, accommodations, etc. This form documents all your expected payments and charges you may incur during your trip so it is important to try to be as specific as possible.
- **- Discuss and confirm in writing with Dr. Putnam what expenses are covered by the grant funds (e.g., flights, transportation, lodging, per diem) and the amounts available to input into the TAR.**
+1. Submit a Travel Authorization Report (TAR) form on URI financials before you book flights, accommodations, etc. This form documents all your expected payments and charges you may incur during your trip so it is important to try to be as specific as possible.   
+ 
+**- Discuss and confirm in writing with Dr. Putnam what expenses are covered by the grant funds (e.g., flights, transportation, lodging, per diem) and the amounts available to input into the TAR.**
+
 2. Once your TAR is approved, enroll in international travel insurance at [Cultural Insurance Services International](https://web.uri.edu/riskmanagement/international-travel-insurance/).
 3. File your plans on the [Putnam Lab Travel Form](https://forms.gle/1zKenjtH2AoqsBq57) 
 4. Once you have returned, you must submit a Travel Expense Report (TER) form ASAP (~1-2 days after returning). This form confirms the exact amounts you spent and what you need to be reimbursed for. Make sure to submit photocopies of all reciepts and convert to USD if you traveled internationally.
