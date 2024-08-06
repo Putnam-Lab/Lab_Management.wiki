@@ -114,9 +114,7 @@ YYYYMMDD_NAME_DESTINATION where YYMMDD is the date of departure
 
 ### **While Traveling**
 
-Keep ALL receipts! Request receipts when not given them. **DO NOT** charge food/beverages to the hotel. Food/beverages need to be on a separate invoice.
-
-"Travelers are required to submit expense reports with original receipts attached in addition to submitting the electronic form with receipts attached online. The report should be forwarded to the URI Travel Office, 103 Carlotti Administration Building."
+Keep ALL original receipts and make electronic copies for the google drive and Travel Expense Report (TER) submission! Request receipts when not given them. **DO NOT** charge food/beverages to the hotel. Food/beverages need to be on a separate invoice and are paid via per diem.
 
 ### **Once Returned**
 
