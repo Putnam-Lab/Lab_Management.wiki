@@ -19,15 +19,24 @@ All Putnam Lab members are expected to keep an online laboratory notebook, see t
 
 ### Slack  
 Email Dr. Putnam and request to be added to the Lab Slack Group. 
+Other Slack groups to request access to are the P3 and PPPkidz for the shared PPP labs. Ask any of the Putnam Lab members to send you an invite.
 
 ### Lab Calendar  
-Email Dr. Putnam and request to be added to the Lab Calendar. 
+Email Dr. Putnam and request to be added to the Lab Calendar (Lab Happenings and meetings).
 
 ### Lab Github  
 Sign up for a [Github account](https://github.com/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F&source=header-home). Email Dr. Putnam with your Github username and request to be added to the Lab Github Group. 
+Additionally, ask Dr. Putnam to share with you a private repository for sharing your files and opening issues.
+
+### Lab Google Drive
+Email Dr. Putnam to request to be added to the Lab Google Drive. 
+Additionally, ask Dr. Putnam to share with you a private Google Drive folder for sharing your files.
+
+### Lab Teamup 
+Email Dr. Putnam to request to be added to the Teamup PPP reservation calendar. 
 
 ## Lab Computing
-Follow these instructions for [URI HPC access](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_%26_Coding/Putnam_Lab_Node/putnamlab_node_access.md) 
+Follow the instructions for URI HPC access [here](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_&_Coding/Andromeda/Andromeda_Setup.md) and [here](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_%26_Coding/Putnam_Lab_Node/putnamlab_node_access.md). 
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
