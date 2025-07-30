@@ -36,7 +36,7 @@ Additionally, ask Dr. Putnam to share with you a private Google Drive folder for
 Email Dr. Putnam to request to be added to the Teamup PPP reservation calendar. 
 
 ## Lab Computing
-Follow the instructions for URI HPC access [here](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_&_Coding/Andromeda/Andromeda_Setup.md) and [here](https://github.com/Putnam-Lab/Lab_Management/blob/master/Bioinformatics_%26_Coding/Putnam_Lab_Node/putnamlab_node_access.md). 
+Follow the instructions for URI HPC access [here](https://unity.uri.edu/). 
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
