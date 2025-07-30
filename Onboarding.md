@@ -36,7 +36,7 @@ Additionally, ask Dr. Putnam to share with you a private Google Drive folder for
 Email Dr. Putnam to request to be added to the Teamup PPP reservation calendar. 
 
 ## Lab Computing
-Follow the instructions for URI HPC access [here](https://unity.uri.edu/). 
+Follow the instructions for URI HPC access [here](https://unity.uri.edu/) and [here](https://its.uri.edu/research-computing/using-unity/). 
 
 ### For Graduate Students (Master's and PhD students)
 - All graduate students need to complete following lab safety trainings on the [Lab Safety wiki page](https://github.com/Putnam-Lab/Lab_Management/wiki/Lab-Safety)
