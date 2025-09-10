@@ -106,7 +106,7 @@ Under Construction following shift from ListServ to Google Groups
 The building manager for CBLS is Oliver Palmer (oliver_palmer@uri.edu) and can help with getting key card access to rooms in the building, printer access, and any questions about the building or in emergencies. His office is on the lower floor by the loading dock, but is often out and around the building. 
 
 The main molecular and organismal lab space is in CBLS 180 and 190.Dr. Putnam's office is room 191. 190 is the organismal half of the lab where all "dirty" lab processes occur (ie, microscope imaging, titration, air brushing, filtration, anything with seawater, etc). Room 180 is the molecular half of the lab, where DNA, RNA, and protein work is carried out. Our lab spaces in 180 and 190 are shared with the Prada Lab and the Puritz Lab, where most large equipment is shared between labs, but lab benches and storage spaces are allocated separately. See the diagram below for an outline of the molecular lab. Please be respectful of all other researchers when working in the lab because it is a shared space. 
-![](https://raw.githubusercontent.com/Putnam-Lab/Lab_Management/master/images/Molecular-lab.png)
+![](https://github.com/Putnam-Lab/Lab_Management/blob/master/images/20250910_PPP_LabMap.jpg?raw=true)
 
 ### CBLS Aquarium Room
  On the lower level of CBLS in room 92 is the aquarium tank space for coral culture, desk for organismal work, and an incubator for coral culture.
