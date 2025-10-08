@@ -92,10 +92,10 @@ If you are going to work with Carbon Nano Tubes (CNTs) in URI engineering, you M
 
 ### What Chemicals are in our Lab?
 
-[Solid Chemicals](https://docs.google.com/spreadsheets/d/1X6wGnVPajCePGbsdadBYH5-mFtM8woIFlJUdVu7yNpM/edit?usp=sharing)  
-[Liquid Chemicals](https://docs.google.com/spreadsheets/d/1ZXyAUyh6RUrOU4ygkGSEkcTwAymowyCKYtpdmknWDQI/edit?usp=sharing)  
-[Flammable Cabinet](https://docs.google.com/spreadsheets/d/1zK0xu15-GbZZHbMn1c6KBIiyrqHP2JBaZk9D6JZS9m4/edit?usp=sharing)  
-[Acid Cabinet](https://docs.google.com/spreadsheets/d/1dwlUYW4-N5DY5oxGRozCAJFwtQqWlj5EFX-ifgvy3RY/edit?usp=sharing)  
+[Solid Chemicals](https://docs.google.com/spreadsheets/d/1_0Qe9gYnuqSAA0Lr24fjMHW3b2HDtKML87l29piD6uM/edit?gid=1467335978#gid=1467335978)  
+[Liquid Chemicals](https://docs.google.com/spreadsheets/d/1_0Qe9gYnuqSAA0Lr24fjMHW3b2HDtKML87l29piD6uM/edit?gid=1467335978#gid=1467335978)  
+[Flammable Cabinet](https://docs.google.com/spreadsheets/d/1_0Qe9gYnuqSAA0Lr24fjMHW3b2HDtKML87l29piD6uM/edit?gid=1467335978#gid=1467335978)  
+[Acid Cabinet](https://docs.google.com/spreadsheets/d/1_0Qe9gYnuqSAA0Lr24fjMHW3b2HDtKML87l29piD6uM/edit?gid=1467335978#gid=1467335978)  
 
 ### [ONLINE HAZARDOUS WASTE PICKUP FORM](https://web.uri.edu/ehs/online-pickup/)
 If you fill your hazardous waste container, please request the pickup yourself or work with the Lab Captains. Pick ups are only once every two weeks on Thursdays. 
